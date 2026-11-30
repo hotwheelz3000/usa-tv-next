@@ -9,6 +9,14 @@
       "description": "HV:CFD-V4-SERVI"
     },
     {
+      "url": "https://jmp2.uk/plu-5d40bebc5e3d2750a2239d7e.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:JMP2"
+    },
+    {
       "url": "https://jmp2.uk/plu-5c2d64ffbdf11b71587184b8.m3u8",
       "behaviorHints": {
         "notWebReady": true
@@ -17,7 +25,7 @@
       "description": "HV:JMP2"
     },
     {
-      "url": "https://jmp2.uk/plu-5d40bebc5e3d2750a2239d7e.m3u8",
+      "url": "https://jmp2.uk/stvp-USBA300019WF",
       "behaviorHints": {
         "notWebReady": true
       },
@@ -34,14 +42,6 @@
     },
     {
       "url": "https://jmp2.uk/plu-6abab32a198ce62db3f7e54d.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:JMP2"
-    },
-    {
-      "url": "https://jmp2.uk/stvp-USBA300019WF",
       "behaviorHints": {
         "notWebReady": true
       },
