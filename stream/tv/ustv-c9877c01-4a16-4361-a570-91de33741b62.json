@@ -239,6 +239,286 @@
       },
       "name": "FHD",
       "description": "HV:190"
+    },
+    {
+      "url": "http://38.190.100.202:8000/play/a010/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "HD",
+      "description": "HV:38"
+    },
+    {
+      "url": "http://38.190.100.202:8000/play/a028/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "HD",
+      "description": "HV:38"
+    },
+    {
+      "url": "http://38.190.100.202:8000/play/a00v/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "HD",
+      "description": "HV:38"
+    },
+    {
+      "url": "http://38.190.100.202:8000/play/a00p/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "HD",
+      "description": "HV:38"
+    },
+    {
+      "url": "http://38.190.100.202:8000/play/a05o/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "HD",
+      "description": "HV:38"
+    },
+    {
+      "url": "http://38.190.100.202:8000/play/a04x/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:38"
+    },
+    {
+      "url": "http://38.190.100.202:8000/play/a018/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "HD",
+      "description": "HV:38"
+    },
+    {
+      "url": "http://38.190.100.202:8000/play/a01b/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "HD",
+      "description": "HV:38"
+    },
+    {
+      "url": "http://181.224.255.210:8001/play/a0sd/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "HD",
+      "description": "HV:181"
+    },
+    {
+      "url": "http://181.224.255.210:8001/play/a0pt/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "HD",
+      "description": "HV:181"
+    },
+    {
+      "url": "http://181.224.200.5:2277/play/a02k/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "HD",
+      "description": "HV:181"
+    },
+    {
+      "url": "http://181.224.200.5:2277/play/a02h/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "HD",
+      "description": "HV:181"
+    },
+    {
+      "url": "http://181.224.200.5:2277/play/aa07/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "HD",
+      "description": "HV:181"
+    },
+    {
+      "url": "http://181.119.215.61:8000/play/a05x/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:181"
+    },
+    {
+      "url": "http://181.119.215.61:8000/play/a05t/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:181"
+    },
+    {
+      "url": "http://181.119.215.61:8000/play/a05y/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:181"
+    },
+    {
+      "url": "http://205.235.6.29:8000/play/a11h/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "HD",
+      "description": "HV:205"
+    },
+    {
+      "url": "http://205.235.6.29:8000/play/a0zv/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:205"
+    },
+    {
+      "url": "http://205.235.6.29:8000/play/a0zf/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "HD",
+      "description": "HV:205"
+    },
+    {
+      "url": "http://45.228.234.9:8000/play/a05h/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:45"
+    },
+    {
+      "url": "http://45.228.234.9:8000/play/a05j/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:45"
+    },
+    {
+      "url": "http://45.228.234.9:8000/play/a05m/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:45"
+    },
+    {
+      "url": "http://45.228.234.9:8000/play/a05i/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:45"
+    },
+    {
+      "url": "http://45.228.234.9:8000/play/a05c/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:45"
+    },
+    {
+      "url": "http://45.228.234.62:8000/play/a058/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:45"
+    },
+    {
+      "url": "http://45.228.234.62:8000/play/a07q/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:45"
+    },
+    {
+      "url": "http://45.228.234.62:8000/play/a046/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:45"
+    },
+    {
+      "url": "http://45.228.234.62:8000/play/a004/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:45"
+    },
+    {
+      "url": "http://45.228.234.62:8000/play/a07r/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:45"
+    },
+    {
+      "url": "http://45.228.234.62:8000/play/a006/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:45"
+    },
+    {
+      "url": "http://45.228.234.62:8000/play/a005/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:45"
+    },
+    {
+      "url": "http://45.228.234.62:8000/play/a002/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:45"
+    },
+    {
+      "url": "http://181.224.200.5:2277/play/a02o/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "HD",
+      "description": "HV:181"
+    },
+    {
+      "url": "http://181.224.200.5:2277/play/a02l/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "HD",
+      "description": "HV:181"
+    },
+    {
+      "url": "http://181.78.12.119:16123/play/ch19/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "HD",
+      "description": "HV:181"
     }
   ]
 }
