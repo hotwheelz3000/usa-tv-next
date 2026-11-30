@@ -327,6 +327,94 @@
       },
       "name": "Audio",
       "description": "HV:CDN-UE1-PROD"
+    },
+    {
+      "url": "http://181.119.215.61:8000/play/a088/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:181"
+    },
+    {
+      "url": "http://181.119.215.61:8000/play/a08e/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:181"
+    },
+    {
+      "url": "http://45.228.234.9:8000/play/a06n/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:45"
+    },
+    {
+      "url": "http://45.228.234.9:8000/play/a06y/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:45"
+    },
+    {
+      "url": "http://45.228.234.62:8000/play/a00j/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:45"
+    },
+    {
+      "url": "http://45.228.234.62:8000/play/a01a/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:45"
+    },
+    {
+      "url": "http://45.228.234.62:8000/play/a00o/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:45"
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:OTTE"
+    },
+    {
+      "url": "http://38.190.100.202:8000/play/a06n/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:38"
+    },
+    {
+      "url": "http://38.190.100.202:8000/play/a06o/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "HD",
+      "description": "HV:38"
+    },
+    {
+      "url": "https://amg01438-amg01438c37-vizio-us-10912.playouts.now.amagi.tv/playlist.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:AMG01438-AMG"
     }
   ]
 }
