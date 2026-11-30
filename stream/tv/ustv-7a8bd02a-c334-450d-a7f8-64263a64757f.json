@@ -1,12 +1,12 @@
 {
   "streams": [
     {
-      "url": "http://200.115.120.1:8000/play/ca010/index.m3u8",
+      "url": "http://45.228.234.62:8000/play/a024/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "SD",
-      "description": "HV:200"
+      "description": "HV:45"
     },
     {
       "url": "http://181.224.255.210:8001/play/a0mm/index.m3u8",
@@ -15,6 +15,14 @@
       },
       "name": "SD",
       "description": "HV:181"
+    },
+    {
+      "url": "http://38.190.100.202:8000/play/a07x/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:38"
     },
     {
       "url": "http://158.172.217.18:8000/play/a00e/index.m3u8",
@@ -33,14 +41,6 @@
       "description": "HV:TVSEN5"
     },
     {
-      "url": "http://45.167.1.138:8000/play/a00x",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:45"
-    },
-    {
       "url": "https://i.mjh.nz/.r/10-nick-jr.m3u8",
       "behaviorHints": {
         "notWebReady": true
@@ -49,15 +49,7 @@
       "description": "HV:I"
     },
     {
-      "url": "http://38.190.100.202:8000/play/a07x/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:38"
-    },
-    {
-      "url": "http://45.228.234.9:8000/play/a0fz/index.m3u8",
+      "url": "http://45.167.1.138:8000/play/a00x",
       "behaviorHints": {
         "notWebReady": true
       },
@@ -65,7 +57,15 @@
       "description": "HV:45"
     },
     {
-      "url": "http://45.228.234.62:8000/play/a024/index.m3u8",
+      "url": "http://200.115.120.1:8000/play/ca010/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:200"
+    },
+    {
+      "url": "http://45.228.234.9:8000/play/a0fz/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
