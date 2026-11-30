@@ -647,6 +647,286 @@
       },
       "name": "SD",
       "description": "HV:JMP2"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951459/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951459&ads.xumo_streamId=99951459&ads.channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.csid=xumo_web_telemundodeportesahora_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.caid=telemundodeportesahora_linear&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=9d09dfae-2716-45a5-8289-8f94eafda2ec&ads._fw_vcid2=512116:9d09dfae-2716-45a5-8289-8f94eafda2ec&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951227/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951227&ads.xumo_streamId=99951227&ads.channelId=99951227&ads.asnw=169843&ads.afid=35437277&ads.sfid=16772618&ads.csid=xumo_web_TelemundoNoticiasFL_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3905&ads.xumo_contentName=TelemundoNoticiasFL&ads.xumo_providerId=3905&ads.xumo_providerName=TelemundoNoticiasFL&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=cb33adc0-e111-43ca-95a8-e5ef67e23a0f&ads._fw_vcid2=512116:cb33adc0-e111-43ca-95a8-e5ef67e23a0f&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951228/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951228&ads.xumo_streamId=99951228&ads.channelId=99951228&ads.asnw=169843&ads.afid=367536432&ads.sfid=18547008&ads.csid=xumo_web_TelemundoNoticiasNoreste_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3906&ads.xumo_contentName=TelemundoNoticiasNoreste&ads.xumo_providerId=3906&ads.xumo_providerName=TelemundoNoticiasNoreste&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=626f7bc2-4293-408d-b052-42bce74d0bae&ads._fw_vcid2=512116:626f7bc2-4293-408d-b052-42bce74d0bae&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951225/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951225&ads.xumo_streamId=99951225&ads.channelId=99951225&ads.asnw=169843&ads.afid=367536734&ads.sfid=18546988&ads.csid=xumo_web_TelemundoNoticiasCA_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3903&ads.xumo_contentName=TelemundoNoticiasCA&ads.xumo_providerId=3903&ads.xumo_providerName=TelemundoNoticiasCA&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=6ad3bd35-e5f7-4e19-91f3-82a3f9ab0ca6&ads._fw_vcid2=512116:6ad3bd35-e5f7-4e19-91f3-82a3f9ab0ca6&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951226/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951226&ads.xumo_streamId=99951226&ads.channelId=99951226&ads.asnw=169843&ads.afid=367532997&ads.sfid=18546968&ads.csid=xumo_web_TelemundoNoticiasTX_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3904&ads.xumo_contentName=TelemundoNoticiasTX&ads.xumo_providerId=3904&ads.xumo_providerName=TelemundoNoticiasTX&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=0bdb65c2-6672-4610-841c-b09744907a92&ads._fw_vcid2=512116:0bdb65c2-6672-4610-841c-b09744907a92&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951556/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951556&ads.xumo_streamId=99951556&ads.channelId=99951556&ads.asnw=169843&ads.afid=469503964&ads.sfid=24396103&ads.csid=xumo_web_TelemundoNoticiasSuroeste_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4442&ads.xumo_contentName=TelemundoNoticiasSuroeste&ads.xumo_providerId=4442&ads.xumo_providerName=TelemundoNoticiasSuroeste&ads.caid=TelemundoNoticiasSuroeste&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=7aa0b99c-a0c5-445a-822b-ef2aa2bba37b&ads._fw_vcid2=512116:7aa0b99c-a0c5-445a-822b-ef2aa2bba37b&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951459/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951459&ads.xumo_streamId=99951459&ads.channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.csid=xumo_web_telemundodeportesahora_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.caid=telemundodeportesahora_linear&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=4a31736a-86e2-4217-a312-ed1417e00b56&ads._fw_vcid2=512116:4a31736a-86e2-4217-a312-ed1417e00b56&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951227/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951227&ads.xumo_streamId=99951227&ads.channelId=99951227&ads.asnw=169843&ads.afid=35437277&ads.sfid=16772618&ads.csid=xumo_web_TelemundoNoticiasFL_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3905&ads.xumo_contentName=TelemundoNoticiasFL&ads.xumo_providerId=3905&ads.xumo_providerName=TelemundoNoticiasFL&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=294b9040-eead-4abe-b6c7-dd02699c07f5&ads._fw_vcid2=512116:294b9040-eead-4abe-b6c7-dd02699c07f5&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951228/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951228&ads.xumo_streamId=99951228&ads.channelId=99951228&ads.asnw=169843&ads.afid=367536432&ads.sfid=18547008&ads.csid=xumo_web_TelemundoNoticiasNoreste_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3906&ads.xumo_contentName=TelemundoNoticiasNoreste&ads.xumo_providerId=3906&ads.xumo_providerName=TelemundoNoticiasNoreste&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=e09b6383-0cca-40d2-99b6-69cf706fba44&ads._fw_vcid2=512116:e09b6383-0cca-40d2-99b6-69cf706fba44&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951225/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951225&ads.xumo_streamId=99951225&ads.channelId=99951225&ads.asnw=169843&ads.afid=367536734&ads.sfid=18546988&ads.csid=xumo_web_TelemundoNoticiasCA_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3903&ads.xumo_contentName=TelemundoNoticiasCA&ads.xumo_providerId=3903&ads.xumo_providerName=TelemundoNoticiasCA&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=27d99ba6-e5c8-4363-9099-dc56dc4d8fa3&ads._fw_vcid2=512116:27d99ba6-e5c8-4363-9099-dc56dc4d8fa3&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951226/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951226&ads.xumo_streamId=99951226&ads.channelId=99951226&ads.asnw=169843&ads.afid=367532997&ads.sfid=18546968&ads.csid=xumo_web_TelemundoNoticiasTX_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3904&ads.xumo_contentName=TelemundoNoticiasTX&ads.xumo_providerId=3904&ads.xumo_providerName=TelemundoNoticiasTX&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=fda8c14c-67a3-405c-a3f3-805809ff626e&ads._fw_vcid2=512116:fda8c14c-67a3-405c-a3f3-805809ff626e&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951556/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951556&ads.xumo_streamId=99951556&ads.channelId=99951556&ads.asnw=169843&ads.afid=469503964&ads.sfid=24396103&ads.csid=xumo_web_TelemundoNoticiasSuroeste_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4442&ads.xumo_contentName=TelemundoNoticiasSuroeste&ads.xumo_providerId=4442&ads.xumo_providerName=TelemundoNoticiasSuroeste&ads.caid=TelemundoNoticiasSuroeste&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=089e06c0-a9c9-4b41-b414-b5e386c521dd&ads._fw_vcid2=512116:089e06c0-a9c9-4b41-b414-b5e386c521dd&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "http://38.190.100.202:8000/play/a04m/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:38"
+    },
+    {
+      "url": "http://45.228.234.9:8000/play/a0gv/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:45"
+    },
+    {
+      "url": "http://45.228.234.62:8000/play/a01s/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:45"
+    },
+    {
+      "url": "http://45.228.234.62:8000/play/a02a/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:45"
+    },
+    {
+      "url": "http://45.228.234.62:8000/play/a034/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:45"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951459/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951459&ads.xumo_streamId=99951459&ads.channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.csid=xumo_web_telemundodeportesahora_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.caid=telemundodeportesahora_linear&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=dfa77fc2-12dc-4937-9825-853b033cc520&ads._fw_vcid2=512116:dfa77fc2-12dc-4937-9825-853b033cc520&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951227/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951227&ads.xumo_streamId=99951227&ads.channelId=99951227&ads.asnw=169843&ads.afid=35437277&ads.sfid=16772618&ads.csid=xumo_web_TelemundoNoticiasFL_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3905&ads.xumo_contentName=TelemundoNoticiasFL&ads.xumo_providerId=3905&ads.xumo_providerName=TelemundoNoticiasFL&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=095dd8f5-c0a2-4fd2-96e3-9c279d34071e&ads._fw_vcid2=512116:095dd8f5-c0a2-4fd2-96e3-9c279d34071e&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951228/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951228&ads.xumo_streamId=99951228&ads.channelId=99951228&ads.asnw=169843&ads.afid=367536432&ads.sfid=18547008&ads.csid=xumo_web_TelemundoNoticiasNoreste_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3906&ads.xumo_contentName=TelemundoNoticiasNoreste&ads.xumo_providerId=3906&ads.xumo_providerName=TelemundoNoticiasNoreste&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=7857ea75-a16b-45ce-bf62-1127f335b9bd&ads._fw_vcid2=512116:7857ea75-a16b-45ce-bf62-1127f335b9bd&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951225/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951225&ads.xumo_streamId=99951225&ads.channelId=99951225&ads.asnw=169843&ads.afid=367536734&ads.sfid=18546988&ads.csid=xumo_web_TelemundoNoticiasCA_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3903&ads.xumo_contentName=TelemundoNoticiasCA&ads.xumo_providerId=3903&ads.xumo_providerName=TelemundoNoticiasCA&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=69c8c139-913e-4ebd-b65b-b480a7987d76&ads._fw_vcid2=512116:69c8c139-913e-4ebd-b65b-b480a7987d76&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951226/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951226&ads.xumo_streamId=99951226&ads.channelId=99951226&ads.asnw=169843&ads.afid=367532997&ads.sfid=18546968&ads.csid=xumo_web_TelemundoNoticiasTX_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3904&ads.xumo_contentName=TelemundoNoticiasTX&ads.xumo_providerId=3904&ads.xumo_providerName=TelemundoNoticiasTX&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=9814e10a-44b9-46c4-b99a-c82e6192465b&ads._fw_vcid2=512116:9814e10a-44b9-46c4-b99a-c82e6192465b&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951556/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951556&ads.xumo_streamId=99951556&ads.channelId=99951556&ads.asnw=169843&ads.afid=469503964&ads.sfid=24396103&ads.csid=xumo_web_TelemundoNoticiasSuroeste_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4442&ads.xumo_contentName=TelemundoNoticiasSuroeste&ads.xumo_providerId=4442&ads.xumo_providerName=TelemundoNoticiasSuroeste&ads.caid=TelemundoNoticiasSuroeste&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=9c157cde-e8cc-4bcc-a741-b1832b2bdb16&ads._fw_vcid2=512116:9c157cde-e8cc-4bcc-a741-b1832b2bdb16&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951459/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951459&ads.xumo_streamId=99951459&ads.channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.csid=xumo_web_telemundodeportesahora_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.caid=telemundodeportesahora_linear&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=1b1b4202-8a1d-4778-831c-6db7d93f6f07&ads._fw_vcid2=512116:1b1b4202-8a1d-4778-831c-6db7d93f6f07&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951227/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951227&ads.xumo_streamId=99951227&ads.channelId=99951227&ads.asnw=169843&ads.afid=35437277&ads.sfid=16772618&ads.csid=xumo_web_TelemundoNoticiasFL_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3905&ads.xumo_contentName=TelemundoNoticiasFL&ads.xumo_providerId=3905&ads.xumo_providerName=TelemundoNoticiasFL&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=6c81bc12-4daf-4d1e-bfc1-2de1d189e26e&ads._fw_vcid2=512116:6c81bc12-4daf-4d1e-bfc1-2de1d189e26e&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951228/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951228&ads.xumo_streamId=99951228&ads.channelId=99951228&ads.asnw=169843&ads.afid=367536432&ads.sfid=18547008&ads.csid=xumo_web_TelemundoNoticiasNoreste_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3906&ads.xumo_contentName=TelemundoNoticiasNoreste&ads.xumo_providerId=3906&ads.xumo_providerName=TelemundoNoticiasNoreste&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=3919fdb7-e574-4192-b778-7516464b8825&ads._fw_vcid2=512116:3919fdb7-e574-4192-b778-7516464b8825&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951225/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951225&ads.xumo_streamId=99951225&ads.channelId=99951225&ads.asnw=169843&ads.afid=367536734&ads.sfid=18546988&ads.csid=xumo_web_TelemundoNoticiasCA_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3903&ads.xumo_contentName=TelemundoNoticiasCA&ads.xumo_providerId=3903&ads.xumo_providerName=TelemundoNoticiasCA&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=808ab3e4-7a91-4e9e-ae2a-33d46069616f&ads._fw_vcid2=512116:808ab3e4-7a91-4e9e-ae2a-33d46069616f&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951226/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951226&ads.xumo_streamId=99951226&ads.channelId=99951226&ads.asnw=169843&ads.afid=367532997&ads.sfid=18546968&ads.csid=xumo_web_TelemundoNoticiasTX_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3904&ads.xumo_contentName=TelemundoNoticiasTX&ads.xumo_providerId=3904&ads.xumo_providerName=TelemundoNoticiasTX&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=43246faa-d041-4784-bedc-94e23aef90b6&ads._fw_vcid2=512116:43246faa-d041-4784-bedc-94e23aef90b6&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951556/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951556&ads.xumo_streamId=99951556&ads.channelId=99951556&ads.asnw=169843&ads.afid=469503964&ads.sfid=24396103&ads.csid=xumo_web_TelemundoNoticiasSuroeste_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4442&ads.xumo_contentName=TelemundoNoticiasSuroeste&ads.xumo_providerId=4442&ads.xumo_providerName=TelemundoNoticiasSuroeste&ads.caid=TelemundoNoticiasSuroeste&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=79f898cf-9461-4eeb-9a6d-c98f6a93dbb1&ads._fw_vcid2=512116:79f898cf-9461-4eeb-9a6d-c98f6a93dbb1&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951459/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951459&ads.xumo_streamId=99951459&ads.channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.csid=xumo_web_telemundodeportesahora_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.caid=telemundodeportesahora_linear&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=2375990b-acf8-4d88-ba6f-ef6678d5d8e2&ads._fw_vcid2=512116:2375990b-acf8-4d88-ba6f-ef6678d5d8e2&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951227/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951227&ads.xumo_streamId=99951227&ads.channelId=99951227&ads.asnw=169843&ads.afid=35437277&ads.sfid=16772618&ads.csid=xumo_web_TelemundoNoticiasFL_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3905&ads.xumo_contentName=TelemundoNoticiasFL&ads.xumo_providerId=3905&ads.xumo_providerName=TelemundoNoticiasFL&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=e0e02651-3134-43db-849b-315184cc10b0&ads._fw_vcid2=512116:e0e02651-3134-43db-849b-315184cc10b0&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951228/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951228&ads.xumo_streamId=99951228&ads.channelId=99951228&ads.asnw=169843&ads.afid=367536432&ads.sfid=18547008&ads.csid=xumo_web_TelemundoNoticiasNoreste_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3906&ads.xumo_contentName=TelemundoNoticiasNoreste&ads.xumo_providerId=3906&ads.xumo_providerName=TelemundoNoticiasNoreste&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=1bcd841d-4930-4da4-9974-6f65a151d9b6&ads._fw_vcid2=512116:1bcd841d-4930-4da4-9974-6f65a151d9b6&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951225/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951225&ads.xumo_streamId=99951225&ads.channelId=99951225&ads.asnw=169843&ads.afid=367536734&ads.sfid=18546988&ads.csid=xumo_web_TelemundoNoticiasCA_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3903&ads.xumo_contentName=TelemundoNoticiasCA&ads.xumo_providerId=3903&ads.xumo_providerName=TelemundoNoticiasCA&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=049858be-3997-4648-abc8-4fcf5e8b6731&ads._fw_vcid2=512116:049858be-3997-4648-abc8-4fcf5e8b6731&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951226/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951226&ads.xumo_streamId=99951226&ads.channelId=99951226&ads.asnw=169843&ads.afid=367532997&ads.sfid=18546968&ads.csid=xumo_web_TelemundoNoticiasTX_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3904&ads.xumo_contentName=TelemundoNoticiasTX&ads.xumo_providerId=3904&ads.xumo_providerName=TelemundoNoticiasTX&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=502670ee-2795-489e-9507-b1356348c8d0&ads._fw_vcid2=512116:502670ee-2795-489e-9507-b1356348c8d0&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951556/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951556&ads.xumo_streamId=99951556&ads.channelId=99951556&ads.asnw=169843&ads.afid=469503964&ads.sfid=24396103&ads.csid=xumo_web_TelemundoNoticiasSuroeste_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4442&ads.xumo_contentName=TelemundoNoticiasSuroeste&ads.xumo_providerId=4442&ads.xumo_providerName=TelemundoNoticiasSuroeste&ads.caid=TelemundoNoticiasSuroeste&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=a957934a-fdc7-4cee-a104-a53290334310&ads._fw_vcid2=512116:a957934a-fdc7-4cee-a104-a53290334310&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
     }
   ]
 }
