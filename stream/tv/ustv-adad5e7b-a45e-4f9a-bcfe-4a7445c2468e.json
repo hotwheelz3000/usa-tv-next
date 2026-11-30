@@ -31,6 +31,14 @@
       },
       "name": "FHD",
       "description": "HV:92"
+    },
+    {
+      "url": "http://181.224.255.210:8001/play/a0qk/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:181"
     }
   ]
 }
