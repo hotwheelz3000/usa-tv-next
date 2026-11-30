@@ -215,6 +215,46 @@
       },
       "name": "Audio",
       "description": "HV:I"
+    },
+    {
+      "url": "https://d2irko5f9gt1c5.cloudfront.net/10008/99951206/hls/playlist.m3u8?ads.xumo_channelId=99951206&ads.csid=xumo_web_PBSAntiquesRoadshowUS_ssai&ads._fw_app_bundle=web.xumo.com&ads.ifa_type=&ads.did=a9acb2fa-22e8-4fb2-8a08-06e89079568f&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads._fw_app_store_url=&ads._fw_content_category=&ads.xumo_contentName=PBSAntiquesRoadshowUS&ads.xumo_providerName=&ads._fw_content_language=en&ads.assetId=&ads._fw_content_genre=&ads.xumo_providerId=&ads._fw_content_rating=&ads.channelId=99951206&ads.xumo_platform=web&ads.site_id=22453",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D2IRKO5F9GT1"
+    },
+    {
+      "url": "https://d2irko5f9gt1c5.cloudfront.net/10008/99951206/hls/playlist.m3u8?ads.xumo_channelId=99951206&ads.csid=xumo_web_PBSAntiquesRoadshowUS_ssai&ads._fw_app_bundle=web.xumo.com&ads.ifa_type=&ads.did=6d3a207e-cc62-482e-b0c2-53af2b3867d3&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads._fw_app_store_url=&ads._fw_content_category=&ads.xumo_contentName=PBSAntiquesRoadshowUS&ads.xumo_providerName=&ads._fw_content_language=en&ads.assetId=&ads._fw_content_genre=&ads.xumo_providerId=&ads._fw_content_rating=&ads.channelId=99951206&ads.xumo_platform=web&ads.site_id=22453",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D2IRKO5F9GT1"
+    },
+    {
+      "url": "https://d2irko5f9gt1c5.cloudfront.net/10008/99951206/hls/playlist.m3u8?ads.xumo_channelId=99951206&ads.csid=xumo_web_PBSAntiquesRoadshowUS_ssai&ads._fw_app_bundle=web.xumo.com&ads.ifa_type=&ads.did=28c85a95-a89e-4d04-9435-8916e4b76cd7&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads._fw_app_store_url=&ads._fw_content_category=&ads.xumo_contentName=PBSAntiquesRoadshowUS&ads.xumo_providerName=&ads._fw_content_language=en&ads.assetId=&ads._fw_content_genre=&ads.xumo_providerId=&ads._fw_content_rating=&ads.channelId=99951206&ads.xumo_platform=web&ads.site_id=22453",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D2IRKO5F9GT1"
+    },
+    {
+      "url": "https://d2irko5f9gt1c5.cloudfront.net/10008/99951206/hls/playlist.m3u8?ads.xumo_channelId=99951206&ads.csid=xumo_web_PBSAntiquesRoadshowUS_ssai&ads._fw_app_bundle=web.xumo.com&ads.ifa_type=&ads.did=6488536a-6ce0-4740-a761-16a6e621d749&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads._fw_app_store_url=&ads._fw_content_category=&ads.xumo_contentName=PBSAntiquesRoadshowUS&ads.xumo_providerName=&ads._fw_content_language=en&ads.assetId=&ads._fw_content_genre=&ads.xumo_providerId=&ads._fw_content_rating=&ads.channelId=99951206&ads.xumo_platform=web&ads.site_id=22453",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D2IRKO5F9GT1"
+    },
+    {
+      "url": "https://d2irko5f9gt1c5.cloudfront.net/10008/99951206/hls/playlist.m3u8?ads.xumo_channelId=99951206&ads.csid=xumo_web_PBSAntiquesRoadshowUS_ssai&ads._fw_app_bundle=web.xumo.com&ads.ifa_type=&ads.did=34c94d5e-d116-4405-a01e-a1ca261774ad&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads._fw_app_store_url=&ads._fw_content_category=&ads.xumo_contentName=PBSAntiquesRoadshowUS&ads.xumo_providerName=&ads._fw_content_language=en&ads.assetId=&ads._fw_content_genre=&ads.xumo_providerId=&ads._fw_content_rating=&ads.channelId=99951206&ads.xumo_platform=web&ads.site_id=22453",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D2IRKO5F9GT1"
     }
   ]
 }
