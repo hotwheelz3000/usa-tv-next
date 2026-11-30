@@ -111,6 +111,70 @@
       },
       "name": "Cinemax (FHD)",
       "description": "MJE"
+    },
+    {
+      "url": "https://dash2.antik.sk/stream/hisi_cinemax/playlist_cbcs.mpd",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:DASH2"
+    },
+    {
+      "url": "http://38.190.100.202:8000/play/a02f/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:38"
+    },
+    {
+      "url": "http://181.224.255.210:8001/play/a0mk/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:181"
+    },
+    {
+      "url": "http://91.235.165.117:8002/play/a08n/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:91"
+    },
+    {
+      "url": "http://91.235.165.117:8002/play/a08o/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:91"
+    },
+    {
+      "url": "http://45.228.234.9:8000/play/a0il/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:45"
+    },
+    {
+      "url": "http://45.228.234.62:8000/play/a06q/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:45"
+    },
+    {
+      "url": "http://51.222.31.20:8000/play/a00l/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:51"
     }
   ]
 }
