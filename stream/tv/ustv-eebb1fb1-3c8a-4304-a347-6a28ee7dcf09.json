@@ -1,20 +1,20 @@
 {
   "streams": [
     {
+      "url": "http://45.228.234.62:8000/play/a057/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:45"
+    },
+    {
       "url": "http://181.119.215.61:8000/play/a0hh/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "SD",
       "description": "HV:181"
-    },
-    {
-      "url": "http://200.115.120.1:8000/play/ca058/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:200"
     },
     {
       "url": "http://38.134.250.110:8000/play/a00n/index.m3u8",
@@ -31,6 +31,30 @@
       },
       "name": "FHD",
       "description": "HV:88"
+    },
+    {
+      "url": "http://181.224.255.210:8001/play/a0mn/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:181"
+    },
+    {
+      "url": "http://38.190.100.202:8000/play/a02k/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:38"
+    },
+    {
+      "url": "http://91.235.165.117:8001/play/a08f/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:91"
     },
     {
       "url": "http://158.172.217.18:8000/play/a010/index.m3u8",
@@ -57,6 +81,14 @@
       "description": "HV:45"
     },
     {
+      "url": "http://200.115.120.1:8000/play/ca058/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:200"
+    },
+    {
       "url": "http://stream.mcquack.net/168/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
@@ -81,39 +113,7 @@
       "description": "HV:D1G8WGJURZ8V"
     },
     {
-      "url": "http://38.190.100.202:8000/play/a02k/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:38"
-    },
-    {
-      "url": "http://181.224.255.210:8001/play/a0mn/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:181"
-    },
-    {
-      "url": "http://91.235.165.117:8001/play/a08f/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:91"
-    },
-    {
       "url": "http://45.228.234.9:8000/play/a0hh/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:45"
-    },
-    {
-      "url": "http://45.228.234.62:8000/play/a057/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
