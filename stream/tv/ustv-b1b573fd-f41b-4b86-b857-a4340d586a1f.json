@@ -1,7 +1,7 @@
 {
   "streams": [
     {
-      "url": "http://45.167.1.138:8000/play/a03g",
+      "url": "http://45.228.234.62:8000/play/a052/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
@@ -9,7 +9,7 @@
       "description": "HV:45"
     },
     {
-      "url": "http://45.228.234.62:8000/play/a052/index.m3u8",
+      "url": "http://45.167.1.138:8000/play/a03g",
       "behaviorHints": {
         "notWebReady": true
       },
