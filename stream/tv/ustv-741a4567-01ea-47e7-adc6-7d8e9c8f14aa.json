@@ -1215,6 +1215,630 @@
       },
       "name": "SD",
       "description": "HV:JMP2"
+    },
+    {
+      "url": "https://amg01438-amg01438c11-vizio-us-10928.playouts.now.amagi.tv/playlist.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:AMG01438-AMG"
+    },
+    {
+      "url": "https://amg01438-amg01438c2-vizio-us-10862.playouts.now.amagi.tv/playlist.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:AMG01438-AMG"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99991247/hls/master.m3u8?ads.xumo_channelId=99991247&ads.asnw=169843&ads.afid=137704898&ads.sfid=16772607&ads.csid=xumo_web_NBCNewsNOW_ssai_cro&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads._fw_did=bd5186d5-a655-430b-8c3d-af6e2a6c6722&ads._fw_vcid2=512116:bd5186d5-a655-430b-8c3d-af6e2a6c6722&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=News,N,DN,Local,LocalNews,News-Local&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads.appName=XumoPlay&ads.xumo_contentId=1828&ads.xumo_contentName=NBCNewsNOW&ads.xumo_providerId=1828&ads.xumo_providerName=NBCNewsNOW&ads.channelId=99991247&ads._fw_ifa_type=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951253/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951253&ads.xumo_streamId=99951253&ads.channelId=99951253&ads.asnw=169843&ads.afid=380753925&ads.sfid=19208128&ads.csid=xumo_web_NBCUSports_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3929&ads.xumo_contentName=NBCUSports&ads.xumo_providerId=3929&ads.xumo_providerName=NBCUSports&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=694e63c5-f012-483b-81ac-605a7a0fbb20&ads._fw_vcid2=512116:694e63c5-f012-483b-81ac-605a7a0fbb20&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951244/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951244&ads.xumo_streamId=99951244&ads.channelId=99951244&ads.asnw=169843&ads.afid=380749282&ads.sfid=19316528&ads.csid=xumo_web_NBCUTNBC_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3941&ads.xumo_contentName=NBCUTNBC&ads.xumo_providerId=3941&ads.xumo_providerName=NBCUTNBC&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=ea33dd63-7339-4e1c-9240-9dc837b0f87f&ads._fw_vcid2=512116:ea33dd63-7339-4e1c-9240-9dc837b0f87f&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99991651/hls/master.m3u8?ads.xumo_channelId=99991651&ads.asnw=169843&ads.afid=310163898&ads.sfid=16772606&ads.csid=xumo_web_NBCLXChannel_ssai_cro&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads._fw_did=a54da466-2520-4342-8e7c-ae5d205b7286&ads._fw_vcid2=512116:a54da466-2520-4342-8e7c-ae5d205b7286&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads.appName=XumoPlay&ads.xumo_contentId=2632&ads.xumo_contentName=NBCLXChannel&ads.xumo_providerId=2632&ads.xumo_providerName=NBCLXChannel&ads.channelId=99991651&ads._fw_ifa_type=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951168/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951168&ads.xumo_streamId=99951168&ads.channelId=99951168&ads.asnw=169843&ads.afid=310133486&ads.sfid=17135549&ads.csid=xumo_web_NBCNBOS_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3820&ads.xumo_contentName=NBCNBOS&ads.xumo_providerId=3820&ads.xumo_providerName=NBCNBOS&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=57a85812-592c-453b-8559-baeacd48727f&ads._fw_vcid2=512116:57a85812-592c-453b-8559-baeacd48727f&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951165/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951165&ads.xumo_streamId=99951165&ads.channelId=99951165&ads.asnw=169843&ads.afid=314828707&ads.sfid=17135549&ads.csid=xumo_web_NBCNCHI_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3818&ads.xumo_contentName=NBCNCHI&ads.xumo_providerId=3818&ads.xumo_providerName=NBCNCHI&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=82f796c8-fa90-475d-9446-f965ead23824&ads._fw_vcid2=512116:82f796c8-fa90-475d-9446-f965ead23824&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951181/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951181&ads.xumo_streamId=99951181&ads.channelId=99951181&ads.asnw=169843&ads.afid=348208756&ads.sfid=17135549&ads.csid=xumo_web_NBCNWAS_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3830&ads.xumo_contentName=NBCNWAS&ads.xumo_providerId=3830&ads.xumo_providerName=NBCNWAS&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=bc65e888-2de4-45f7-a150-9cdeea0121dd&ads._fw_vcid2=512116:bc65e888-2de4-45f7-a150-9cdeea0121dd&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951166/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951166&ads.xumo_streamId=99951166&ads.channelId=99951166&ads.asnw=169843&ads.afid=314830727&ads.sfid=17135549&ads.csid=xumo_web_NBCNPHI_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3819&ads.xumo_contentName=NBCNPHI&ads.xumo_providerId=3819&ads.xumo_providerName=NBCNPHI&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=6ef7c6c1-4af0-4082-94eb-8c92032dbd47&ads._fw_vcid2=512116:6ef7c6c1-4af0-4082-94eb-8c92032dbd47&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951163/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951163&ads.xumo_streamId=99951163&ads.channelId=99951163&ads.asnw=169843&ads.afid=314830728&ads.sfid=17135549&ads.csid=xumo_web_NBCNNY_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3816&ads.xumo_contentName=NBCNNY&ads.xumo_providerId=3816&ads.xumo_providerName=NBCNNY&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=7b7f8985-5479-4d3f-a30b-67cb4021eaf1&ads._fw_vcid2=512116:7b7f8985-5479-4d3f-a30b-67cb4021eaf1&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951167/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951167&ads.xumo_streamId=99951167&ads.channelId=99951167&ads.asnw=169843&ads.afid=314827096&ads.sfid=17135549&ads.csid=xumo_web_NBCNFL_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3823&ads.xumo_contentName=NBCNFL&ads.xumo_providerId=3823&ads.xumo_providerName=NBCNFL&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=76fc30ac-1668-4dd9-94ba-d09b543c0643&ads._fw_vcid2=512116:76fc30ac-1668-4dd9-94ba-d09b543c0643&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951162/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951162&ads.xumo_streamId=99951162&ads.channelId=99951162&ads.asnw=169843&ads.afid=348208856&ads.sfid=17135549&ads.csid=xumo_web_NBCNBA_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3822&ads.xumo_contentName=NBCNBA&ads.xumo_providerId=3822&ads.xumo_providerName=NBCNBA&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=82baba72-23b9-4cac-8f52-5da54436a97b&ads._fw_vcid2=512116:82baba72-23b9-4cac-8f52-5da54436a97b&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951182/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951182&ads.xumo_streamId=99951182&ads.channelId=99951182&ads.asnw=169843&ads.afid=348207725&ads.sfid=17135549&ads.csid=xumo_web_NBCNDAL_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3831&ads.xumo_contentName=NBCNDAL&ads.xumo_providerId=3831&ads.xumo_providerName=NBCNDAL&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=8da048d5-0ad6-43ff-90c1-1637e1fe212c&ads._fw_vcid2=512116:8da048d5-0ad6-43ff-90c1-1637e1fe212c&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951164/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951164&ads.xumo_streamId=99951164&ads.channelId=99951164&ads.asnw=169843&ads.afid=314801499&ads.sfid=17135549&ads.csid=xumo_web_NBCNLA_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3817&ads.xumo_contentName=NBCNLA&ads.xumo_providerId=3817&ads.xumo_providerName=NBCNLA&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=41d98c2b-ca13-4f6e-bd99-c96e3cad62bb&ads._fw_vcid2=512116:41d98c2b-ca13-4f6e-bd99-c96e3cad62bb&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951185/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951185&ads.xumo_streamId=99951185&ads.channelId=99951185&ads.asnw=169843&ads.afid=348209253&ads.sfid=17135549&ads.csid=xumo_web_NBCNSD_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3821&ads.xumo_contentName=NBCNSD&ads.xumo_providerId=3821&ads.xumo_providerName=NBCNSD&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=3ce9b00d-84af-4d3d-85b7-868428c3a47f&ads._fw_vcid2=512116:3ce9b00d-84af-4d3d-85b7-868428c3a47f&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951183/hls/master.m3u8?ads.xumo_channelId=99951183&ads.asnw=169843&ads.afid=348209236&ads.sfid=17135549&ads.csid=xumo_web_NBCNCT_ssai_cro&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads._fw_did=03ad29e5-d827-4168-bec5-3838420be9d3&ads._fw_vcid2=512116:03ad29e5-d827-4168-bec5-3838420be9d3&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads.appName=XumoPlay&ads.xumo_contentId=3832&ads.xumo_contentName=NBCNCT&ads.xumo_providerId=3832&ads.xumo_providerName=NBCNCT&ads.channelId=99951183&ads._fw_ifa_type=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://amg01438-amg01438c17-vizio-us-10900.playouts.now.amagi.tv/playlist.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:AMG01438-AMG"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99991247/hls/master.m3u8?ads.xumo_channelId=99991247&ads.asnw=169843&ads.afid=137704898&ads.sfid=16772607&ads.csid=xumo_web_NBCNewsNOW_ssai_cro&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads._fw_did=a9f2ef49-8a8b-4636-979f-81a0cde60c7d&ads._fw_vcid2=512116:a9f2ef49-8a8b-4636-979f-81a0cde60c7d&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=News,N,DN,Local,LocalNews,News-Local&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads.appName=XumoPlay&ads.xumo_contentId=1828&ads.xumo_contentName=NBCNewsNOW&ads.xumo_providerId=1828&ads.xumo_providerName=NBCNewsNOW&ads.channelId=99991247&ads._fw_ifa_type=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951253/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951253&ads.xumo_streamId=99951253&ads.channelId=99951253&ads.asnw=169843&ads.afid=380753925&ads.sfid=19208128&ads.csid=xumo_web_NBCUSports_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3929&ads.xumo_contentName=NBCUSports&ads.xumo_providerId=3929&ads.xumo_providerName=NBCUSports&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=1636da05-7b97-43ab-bcaf-44d5e5392ae7&ads._fw_vcid2=512116:1636da05-7b97-43ab-bcaf-44d5e5392ae7&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951244/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951244&ads.xumo_streamId=99951244&ads.channelId=99951244&ads.asnw=169843&ads.afid=380749282&ads.sfid=19316528&ads.csid=xumo_web_NBCUTNBC_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3941&ads.xumo_contentName=NBCUTNBC&ads.xumo_providerId=3941&ads.xumo_providerName=NBCUTNBC&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=57eee529-3893-4e33-b3be-80fcc093286d&ads._fw_vcid2=512116:57eee529-3893-4e33-b3be-80fcc093286d&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99991651/hls/master.m3u8?ads.xumo_channelId=99991651&ads.asnw=169843&ads.afid=310163898&ads.sfid=16772606&ads.csid=xumo_web_NBCLXChannel_ssai_cro&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads._fw_did=5d76e555-b7e2-462e-a9a5-311cc6682866&ads._fw_vcid2=512116:5d76e555-b7e2-462e-a9a5-311cc6682866&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads.appName=XumoPlay&ads.xumo_contentId=2632&ads.xumo_contentName=NBCLXChannel&ads.xumo_providerId=2632&ads.xumo_providerName=NBCLXChannel&ads.channelId=99991651&ads._fw_ifa_type=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951168/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951168&ads.xumo_streamId=99951168&ads.channelId=99951168&ads.asnw=169843&ads.afid=310133486&ads.sfid=17135549&ads.csid=xumo_web_NBCNBOS_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3820&ads.xumo_contentName=NBCNBOS&ads.xumo_providerId=3820&ads.xumo_providerName=NBCNBOS&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=f8f1d867-369c-4a45-a927-c89307c21785&ads._fw_vcid2=512116:f8f1d867-369c-4a45-a927-c89307c21785&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951165/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951165&ads.xumo_streamId=99951165&ads.channelId=99951165&ads.asnw=169843&ads.afid=314828707&ads.sfid=17135549&ads.csid=xumo_web_NBCNCHI_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3818&ads.xumo_contentName=NBCNCHI&ads.xumo_providerId=3818&ads.xumo_providerName=NBCNCHI&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=3c199612-30cb-47aa-9952-19e234ea1d03&ads._fw_vcid2=512116:3c199612-30cb-47aa-9952-19e234ea1d03&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951181/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951181&ads.xumo_streamId=99951181&ads.channelId=99951181&ads.asnw=169843&ads.afid=348208756&ads.sfid=17135549&ads.csid=xumo_web_NBCNWAS_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3830&ads.xumo_contentName=NBCNWAS&ads.xumo_providerId=3830&ads.xumo_providerName=NBCNWAS&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=faedeb1b-c1e2-4c77-8695-1cdd991befdf&ads._fw_vcid2=512116:faedeb1b-c1e2-4c77-8695-1cdd991befdf&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951166/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951166&ads.xumo_streamId=99951166&ads.channelId=99951166&ads.asnw=169843&ads.afid=314830727&ads.sfid=17135549&ads.csid=xumo_web_NBCNPHI_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3819&ads.xumo_contentName=NBCNPHI&ads.xumo_providerId=3819&ads.xumo_providerName=NBCNPHI&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=552d9373-af65-42d5-973c-ffb42486f879&ads._fw_vcid2=512116:552d9373-af65-42d5-973c-ffb42486f879&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951163/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951163&ads.xumo_streamId=99951163&ads.channelId=99951163&ads.asnw=169843&ads.afid=314830728&ads.sfid=17135549&ads.csid=xumo_web_NBCNNY_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3816&ads.xumo_contentName=NBCNNY&ads.xumo_providerId=3816&ads.xumo_providerName=NBCNNY&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=55a3cdd8-660e-42ea-b5da-df3df4b5691c&ads._fw_vcid2=512116:55a3cdd8-660e-42ea-b5da-df3df4b5691c&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951167/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951167&ads.xumo_streamId=99951167&ads.channelId=99951167&ads.asnw=169843&ads.afid=314827096&ads.sfid=17135549&ads.csid=xumo_web_NBCNFL_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3823&ads.xumo_contentName=NBCNFL&ads.xumo_providerId=3823&ads.xumo_providerName=NBCNFL&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=4a0277df-bc76-42b6-b3ba-221873401ba5&ads._fw_vcid2=512116:4a0277df-bc76-42b6-b3ba-221873401ba5&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951162/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951162&ads.xumo_streamId=99951162&ads.channelId=99951162&ads.asnw=169843&ads.afid=348208856&ads.sfid=17135549&ads.csid=xumo_web_NBCNBA_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3822&ads.xumo_contentName=NBCNBA&ads.xumo_providerId=3822&ads.xumo_providerName=NBCNBA&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=7a5e2feb-1405-4ca1-8e60-af5fcdc5869a&ads._fw_vcid2=512116:7a5e2feb-1405-4ca1-8e60-af5fcdc5869a&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951182/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951182&ads.xumo_streamId=99951182&ads.channelId=99951182&ads.asnw=169843&ads.afid=348207725&ads.sfid=17135549&ads.csid=xumo_web_NBCNDAL_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3831&ads.xumo_contentName=NBCNDAL&ads.xumo_providerId=3831&ads.xumo_providerName=NBCNDAL&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=30f6f132-5d78-4b04-9c82-da4dde0e7a84&ads._fw_vcid2=512116:30f6f132-5d78-4b04-9c82-da4dde0e7a84&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951164/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951164&ads.xumo_streamId=99951164&ads.channelId=99951164&ads.asnw=169843&ads.afid=314801499&ads.sfid=17135549&ads.csid=xumo_web_NBCNLA_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3817&ads.xumo_contentName=NBCNLA&ads.xumo_providerId=3817&ads.xumo_providerName=NBCNLA&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=aa523d69-4960-496d-b243-ce2a76791499&ads._fw_vcid2=512116:aa523d69-4960-496d-b243-ce2a76791499&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951185/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951185&ads.xumo_streamId=99951185&ads.channelId=99951185&ads.asnw=169843&ads.afid=348209253&ads.sfid=17135549&ads.csid=xumo_web_NBCNSD_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3821&ads.xumo_contentName=NBCNSD&ads.xumo_providerId=3821&ads.xumo_providerName=NBCNSD&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=05a67a33-7c07-4d80-9fef-c28c696126fb&ads._fw_vcid2=512116:05a67a33-7c07-4d80-9fef-c28c696126fb&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951183/hls/master.m3u8?ads.xumo_channelId=99951183&ads.asnw=169843&ads.afid=348209236&ads.sfid=17135549&ads.csid=xumo_web_NBCNCT_ssai_cro&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads._fw_did=32b24a6b-8cb0-435a-b627-a989cbc15ebd&ads._fw_vcid2=512116:32b24a6b-8cb0-435a-b627-a989cbc15ebd&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads.appName=XumoPlay&ads.xumo_contentId=3832&ads.xumo_contentName=NBCNCT&ads.xumo_providerId=3832&ads.xumo_providerName=NBCNCT&ads.channelId=99951183&ads._fw_ifa_type=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99991247/hls/master.m3u8?ads.xumo_channelId=99991247&ads.asnw=169843&ads.afid=137704898&ads.sfid=16772607&ads.csid=xumo_web_NBCNewsNOW_ssai_cro&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads._fw_did=a1104484-0462-4e93-8a70-67c73b629302&ads._fw_vcid2=512116:a1104484-0462-4e93-8a70-67c73b629302&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=News,N,DN,Local,LocalNews,News-Local&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads.appName=XumoPlay&ads.xumo_contentId=1828&ads.xumo_contentName=NBCNewsNOW&ads.xumo_providerId=1828&ads.xumo_providerName=NBCNewsNOW&ads.channelId=99991247&ads._fw_ifa_type=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951253/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951253&ads.xumo_streamId=99951253&ads.channelId=99951253&ads.asnw=169843&ads.afid=380753925&ads.sfid=19208128&ads.csid=xumo_web_NBCUSports_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3929&ads.xumo_contentName=NBCUSports&ads.xumo_providerId=3929&ads.xumo_providerName=NBCUSports&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=994e92ba-dfbc-422e-bf2e-82f7716601f3&ads._fw_vcid2=512116:994e92ba-dfbc-422e-bf2e-82f7716601f3&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951244/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951244&ads.xumo_streamId=99951244&ads.channelId=99951244&ads.asnw=169843&ads.afid=380749282&ads.sfid=19316528&ads.csid=xumo_web_NBCUTNBC_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3941&ads.xumo_contentName=NBCUTNBC&ads.xumo_providerId=3941&ads.xumo_providerName=NBCUTNBC&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=6bf1dc67-3884-4f70-a436-858a9f4cb0cd&ads._fw_vcid2=512116:6bf1dc67-3884-4f70-a436-858a9f4cb0cd&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99991651/hls/master.m3u8?ads.xumo_channelId=99991651&ads.asnw=169843&ads.afid=310163898&ads.sfid=16772606&ads.csid=xumo_web_NBCLXChannel_ssai_cro&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads._fw_did=0159673d-ce4d-41e2-a97b-c24b48f44768&ads._fw_vcid2=512116:0159673d-ce4d-41e2-a97b-c24b48f44768&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads.appName=XumoPlay&ads.xumo_contentId=2632&ads.xumo_contentName=NBCLXChannel&ads.xumo_providerId=2632&ads.xumo_providerName=NBCLXChannel&ads.channelId=99991651&ads._fw_ifa_type=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951168/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951168&ads.xumo_streamId=99951168&ads.channelId=99951168&ads.asnw=169843&ads.afid=310133486&ads.sfid=17135549&ads.csid=xumo_web_NBCNBOS_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3820&ads.xumo_contentName=NBCNBOS&ads.xumo_providerId=3820&ads.xumo_providerName=NBCNBOS&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=e08a31ac-be2d-4e64-8ac0-c971866f452d&ads._fw_vcid2=512116:e08a31ac-be2d-4e64-8ac0-c971866f452d&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951165/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951165&ads.xumo_streamId=99951165&ads.channelId=99951165&ads.asnw=169843&ads.afid=314828707&ads.sfid=17135549&ads.csid=xumo_web_NBCNCHI_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3818&ads.xumo_contentName=NBCNCHI&ads.xumo_providerId=3818&ads.xumo_providerName=NBCNCHI&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=937b40e5-c0ba-4c97-8449-a42858be19a6&ads._fw_vcid2=512116:937b40e5-c0ba-4c97-8449-a42858be19a6&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951181/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951181&ads.xumo_streamId=99951181&ads.channelId=99951181&ads.asnw=169843&ads.afid=348208756&ads.sfid=17135549&ads.csid=xumo_web_NBCNWAS_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3830&ads.xumo_contentName=NBCNWAS&ads.xumo_providerId=3830&ads.xumo_providerName=NBCNWAS&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=f66eb9b7-3e1f-4a10-ab7e-814765296386&ads._fw_vcid2=512116:f66eb9b7-3e1f-4a10-ab7e-814765296386&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951166/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951166&ads.xumo_streamId=99951166&ads.channelId=99951166&ads.asnw=169843&ads.afid=314830727&ads.sfid=17135549&ads.csid=xumo_web_NBCNPHI_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3819&ads.xumo_contentName=NBCNPHI&ads.xumo_providerId=3819&ads.xumo_providerName=NBCNPHI&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=bee122c7-b815-4355-963a-954da96124d6&ads._fw_vcid2=512116:bee122c7-b815-4355-963a-954da96124d6&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951163/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951163&ads.xumo_streamId=99951163&ads.channelId=99951163&ads.asnw=169843&ads.afid=314830728&ads.sfid=17135549&ads.csid=xumo_web_NBCNNY_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3816&ads.xumo_contentName=NBCNNY&ads.xumo_providerId=3816&ads.xumo_providerName=NBCNNY&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=c8702f6a-98e1-43dc-bde3-cb461592d444&ads._fw_vcid2=512116:c8702f6a-98e1-43dc-bde3-cb461592d444&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951167/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951167&ads.xumo_streamId=99951167&ads.channelId=99951167&ads.asnw=169843&ads.afid=314827096&ads.sfid=17135549&ads.csid=xumo_web_NBCNFL_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3823&ads.xumo_contentName=NBCNFL&ads.xumo_providerId=3823&ads.xumo_providerName=NBCNFL&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=bbfe9612-4a68-4a45-93fa-ed8e057f3f48&ads._fw_vcid2=512116:bbfe9612-4a68-4a45-93fa-ed8e057f3f48&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951162/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951162&ads.xumo_streamId=99951162&ads.channelId=99951162&ads.asnw=169843&ads.afid=348208856&ads.sfid=17135549&ads.csid=xumo_web_NBCNBA_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3822&ads.xumo_contentName=NBCNBA&ads.xumo_providerId=3822&ads.xumo_providerName=NBCNBA&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=4cebb191-fd22-42ba-814e-9a40231c497f&ads._fw_vcid2=512116:4cebb191-fd22-42ba-814e-9a40231c497f&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951182/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951182&ads.xumo_streamId=99951182&ads.channelId=99951182&ads.asnw=169843&ads.afid=348207725&ads.sfid=17135549&ads.csid=xumo_web_NBCNDAL_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3831&ads.xumo_contentName=NBCNDAL&ads.xumo_providerId=3831&ads.xumo_providerName=NBCNDAL&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=82e54b5c-d769-48dd-92c6-d2d4fe848ca1&ads._fw_vcid2=512116:82e54b5c-d769-48dd-92c6-d2d4fe848ca1&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951164/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951164&ads.xumo_streamId=99951164&ads.channelId=99951164&ads.asnw=169843&ads.afid=314801499&ads.sfid=17135549&ads.csid=xumo_web_NBCNLA_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3817&ads.xumo_contentName=NBCNLA&ads.xumo_providerId=3817&ads.xumo_providerName=NBCNLA&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=c94cafca-6b68-42c6-97df-80c79ee82204&ads._fw_vcid2=512116:c94cafca-6b68-42c6-97df-80c79ee82204&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951185/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951185&ads.xumo_streamId=99951185&ads.channelId=99951185&ads.asnw=169843&ads.afid=348209253&ads.sfid=17135549&ads.csid=xumo_web_NBCNSD_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3821&ads.xumo_contentName=NBCNSD&ads.xumo_providerId=3821&ads.xumo_providerName=NBCNSD&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=77ee6db7-8711-46cb-89e8-70a62461995c&ads._fw_vcid2=512116:77ee6db7-8711-46cb-89e8-70a62461995c&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951183/hls/master.m3u8?ads.xumo_channelId=99951183&ads.asnw=169843&ads.afid=348209236&ads.sfid=17135549&ads.csid=xumo_web_NBCNCT_ssai_cro&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads._fw_did=10a87b42-ab9f-47ce-aae0-8c5d13f89995&ads._fw_vcid2=512116:10a87b42-ab9f-47ce-aae0-8c5d13f89995&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads.appName=XumoPlay&ads.xumo_contentId=3832&ads.xumo_contentName=NBCNCT&ads.xumo_providerId=3832&ads.xumo_providerName=NBCNCT&ads.channelId=99951183&ads._fw_ifa_type=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99991247/hls/master.m3u8?ads.xumo_channelId=99991247&ads.asnw=169843&ads.afid=137704898&ads.sfid=16772607&ads.csid=xumo_web_NBCNewsNOW_ssai_cro&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads._fw_did=fb4c859a-3897-421a-8a41-397b65cbca96&ads._fw_vcid2=512116:fb4c859a-3897-421a-8a41-397b65cbca96&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=News,N,DN,Local,LocalNews,News-Local&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads.appName=XumoPlay&ads.xumo_contentId=1828&ads.xumo_contentName=NBCNewsNOW&ads.xumo_providerId=1828&ads.xumo_providerName=NBCNewsNOW&ads.channelId=99991247&ads._fw_ifa_type=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951253/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951253&ads.xumo_streamId=99951253&ads.channelId=99951253&ads.asnw=169843&ads.afid=380753925&ads.sfid=19208128&ads.csid=xumo_web_NBCUSports_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3929&ads.xumo_contentName=NBCUSports&ads.xumo_providerId=3929&ads.xumo_providerName=NBCUSports&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=428305f0-78b2-42bb-84bf-e5ca8c4c8968&ads._fw_vcid2=512116:428305f0-78b2-42bb-84bf-e5ca8c4c8968&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951244/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951244&ads.xumo_streamId=99951244&ads.channelId=99951244&ads.asnw=169843&ads.afid=380749282&ads.sfid=19316528&ads.csid=xumo_web_NBCUTNBC_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3941&ads.xumo_contentName=NBCUTNBC&ads.xumo_providerId=3941&ads.xumo_providerName=NBCUTNBC&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=f148cb76-473c-4443-a337-69fce77a164e&ads._fw_vcid2=512116:f148cb76-473c-4443-a337-69fce77a164e&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99991651/hls/master.m3u8?ads.xumo_channelId=99991651&ads.asnw=169843&ads.afid=310163898&ads.sfid=16772606&ads.csid=xumo_web_NBCLXChannel_ssai_cro&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads._fw_did=9f644dd5-3197-4666-a189-acbe9cf16ef1&ads._fw_vcid2=512116:9f644dd5-3197-4666-a189-acbe9cf16ef1&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads.appName=XumoPlay&ads.xumo_contentId=2632&ads.xumo_contentName=NBCLXChannel&ads.xumo_providerId=2632&ads.xumo_providerName=NBCLXChannel&ads.channelId=99991651&ads._fw_ifa_type=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951168/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951168&ads.xumo_streamId=99951168&ads.channelId=99951168&ads.asnw=169843&ads.afid=310133486&ads.sfid=17135549&ads.csid=xumo_web_NBCNBOS_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3820&ads.xumo_contentName=NBCNBOS&ads.xumo_providerId=3820&ads.xumo_providerName=NBCNBOS&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=77ab37b2-d638-4ac3-89c1-26264b659504&ads._fw_vcid2=512116:77ab37b2-d638-4ac3-89c1-26264b659504&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951165/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951165&ads.xumo_streamId=99951165&ads.channelId=99951165&ads.asnw=169843&ads.afid=314828707&ads.sfid=17135549&ads.csid=xumo_web_NBCNCHI_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3818&ads.xumo_contentName=NBCNCHI&ads.xumo_providerId=3818&ads.xumo_providerName=NBCNCHI&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=8d67b43d-b803-40b8-921f-58c3c61eece2&ads._fw_vcid2=512116:8d67b43d-b803-40b8-921f-58c3c61eece2&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951181/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951181&ads.xumo_streamId=99951181&ads.channelId=99951181&ads.asnw=169843&ads.afid=348208756&ads.sfid=17135549&ads.csid=xumo_web_NBCNWAS_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3830&ads.xumo_contentName=NBCNWAS&ads.xumo_providerId=3830&ads.xumo_providerName=NBCNWAS&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=f8936c3f-0e69-48ea-81d2-0ee38752f445&ads._fw_vcid2=512116:f8936c3f-0e69-48ea-81d2-0ee38752f445&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951166/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951166&ads.xumo_streamId=99951166&ads.channelId=99951166&ads.asnw=169843&ads.afid=314830727&ads.sfid=17135549&ads.csid=xumo_web_NBCNPHI_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3819&ads.xumo_contentName=NBCNPHI&ads.xumo_providerId=3819&ads.xumo_providerName=NBCNPHI&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=7ea05072-4648-4a9d-ac7f-bf1f8517bf82&ads._fw_vcid2=512116:7ea05072-4648-4a9d-ac7f-bf1f8517bf82&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951163/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951163&ads.xumo_streamId=99951163&ads.channelId=99951163&ads.asnw=169843&ads.afid=314830728&ads.sfid=17135549&ads.csid=xumo_web_NBCNNY_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3816&ads.xumo_contentName=NBCNNY&ads.xumo_providerId=3816&ads.xumo_providerName=NBCNNY&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=6fe3d099-bce6-463d-a32e-15f9b6d3989e&ads._fw_vcid2=512116:6fe3d099-bce6-463d-a32e-15f9b6d3989e&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951167/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951167&ads.xumo_streamId=99951167&ads.channelId=99951167&ads.asnw=169843&ads.afid=314827096&ads.sfid=17135549&ads.csid=xumo_web_NBCNFL_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3823&ads.xumo_contentName=NBCNFL&ads.xumo_providerId=3823&ads.xumo_providerName=NBCNFL&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=5c3b4e35-cd1e-406d-ac05-ed96ad6cb639&ads._fw_vcid2=512116:5c3b4e35-cd1e-406d-ac05-ed96ad6cb639&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951162/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951162&ads.xumo_streamId=99951162&ads.channelId=99951162&ads.asnw=169843&ads.afid=348208856&ads.sfid=17135549&ads.csid=xumo_web_NBCNBA_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3822&ads.xumo_contentName=NBCNBA&ads.xumo_providerId=3822&ads.xumo_providerName=NBCNBA&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=148e2a6c-01c5-4f83-a72c-380fe515685a&ads._fw_vcid2=512116:148e2a6c-01c5-4f83-a72c-380fe515685a&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951182/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951182&ads.xumo_streamId=99951182&ads.channelId=99951182&ads.asnw=169843&ads.afid=348207725&ads.sfid=17135549&ads.csid=xumo_web_NBCNDAL_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3831&ads.xumo_contentName=NBCNDAL&ads.xumo_providerId=3831&ads.xumo_providerName=NBCNDAL&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=ed870b92-9833-42e8-a0ae-3038f0e10698&ads._fw_vcid2=512116:ed870b92-9833-42e8-a0ae-3038f0e10698&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951164/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951164&ads.xumo_streamId=99951164&ads.channelId=99951164&ads.asnw=169843&ads.afid=314801499&ads.sfid=17135549&ads.csid=xumo_web_NBCNLA_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3817&ads.xumo_contentName=NBCNLA&ads.xumo_providerId=3817&ads.xumo_providerName=NBCNLA&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=83a5563e-36e0-4878-bed2-ef2082b473cd&ads._fw_vcid2=512116:83a5563e-36e0-4878-bed2-ef2082b473cd&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951185/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951185&ads.xumo_streamId=99951185&ads.channelId=99951185&ads.asnw=169843&ads.afid=348209253&ads.sfid=17135549&ads.csid=xumo_web_NBCNSD_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3821&ads.xumo_contentName=NBCNSD&ads.xumo_providerId=3821&ads.xumo_providerName=NBCNSD&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=af035bf4-91d3-47f3-be23-af8a5d07d220&ads._fw_vcid2=512116:af035bf4-91d3-47f3-be23-af8a5d07d220&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951183/hls/master.m3u8?ads.xumo_channelId=99951183&ads.asnw=169843&ads.afid=348209236&ads.sfid=17135549&ads.csid=xumo_web_NBCNCT_ssai_cro&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads._fw_did=7b9ad27a-c131-4ca9-b381-f63f47eb6666&ads._fw_vcid2=512116:7b9ad27a-c131-4ca9-b381-f63f47eb6666&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads.appName=XumoPlay&ads.xumo_contentId=3832&ads.xumo_contentName=NBCNCT&ads.xumo_providerId=3832&ads.xumo_providerName=NBCNCT&ads.channelId=99951183&ads._fw_ifa_type=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99991247/hls/master.m3u8?ads.xumo_channelId=99991247&ads.asnw=169843&ads.afid=137704898&ads.sfid=16772607&ads.csid=xumo_web_NBCNewsNOW_ssai_cro&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads._fw_did=144096ca-7574-4c7b-9555-c1a66e1ca339&ads._fw_vcid2=512116:144096ca-7574-4c7b-9555-c1a66e1ca339&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=News,N,DN,Local,LocalNews,News-Local&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads.appName=XumoPlay&ads.xumo_contentId=1828&ads.xumo_contentName=NBCNewsNOW&ads.xumo_providerId=1828&ads.xumo_providerName=NBCNewsNOW&ads.channelId=99991247&ads._fw_ifa_type=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951253/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951253&ads.xumo_streamId=99951253&ads.channelId=99951253&ads.asnw=169843&ads.afid=380753925&ads.sfid=19208128&ads.csid=xumo_web_NBCUSports_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3929&ads.xumo_contentName=NBCUSports&ads.xumo_providerId=3929&ads.xumo_providerName=NBCUSports&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=82b6fb15-8d62-4b2a-b30b-46f2f5cca445&ads._fw_vcid2=512116:82b6fb15-8d62-4b2a-b30b-46f2f5cca445&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951244/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951244&ads.xumo_streamId=99951244&ads.channelId=99951244&ads.asnw=169843&ads.afid=380749282&ads.sfid=19316528&ads.csid=xumo_web_NBCUTNBC_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3941&ads.xumo_contentName=NBCUTNBC&ads.xumo_providerId=3941&ads.xumo_providerName=NBCUTNBC&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=a1b462f8-1e18-4141-8ef6-c7305a9980e2&ads._fw_vcid2=512116:a1b462f8-1e18-4141-8ef6-c7305a9980e2&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99991651/hls/master.m3u8?ads.xumo_channelId=99991651&ads.asnw=169843&ads.afid=310163898&ads.sfid=16772606&ads.csid=xumo_web_NBCLXChannel_ssai_cro&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads._fw_did=88210e61-58f9-4800-b8b2-8e1dc8514172&ads._fw_vcid2=512116:88210e61-58f9-4800-b8b2-8e1dc8514172&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads.appName=XumoPlay&ads.xumo_contentId=2632&ads.xumo_contentName=NBCLXChannel&ads.xumo_providerId=2632&ads.xumo_providerName=NBCLXChannel&ads.channelId=99991651&ads._fw_ifa_type=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951168/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951168&ads.xumo_streamId=99951168&ads.channelId=99951168&ads.asnw=169843&ads.afid=310133486&ads.sfid=17135549&ads.csid=xumo_web_NBCNBOS_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3820&ads.xumo_contentName=NBCNBOS&ads.xumo_providerId=3820&ads.xumo_providerName=NBCNBOS&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=a5e3c010-c61b-4d01-b79e-d89fa8b9de03&ads._fw_vcid2=512116:a5e3c010-c61b-4d01-b79e-d89fa8b9de03&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951165/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951165&ads.xumo_streamId=99951165&ads.channelId=99951165&ads.asnw=169843&ads.afid=314828707&ads.sfid=17135549&ads.csid=xumo_web_NBCNCHI_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3818&ads.xumo_contentName=NBCNCHI&ads.xumo_providerId=3818&ads.xumo_providerName=NBCNCHI&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=6807dc07-ae8b-4e05-88ab-4b348900ae43&ads._fw_vcid2=512116:6807dc07-ae8b-4e05-88ab-4b348900ae43&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951181/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951181&ads.xumo_streamId=99951181&ads.channelId=99951181&ads.asnw=169843&ads.afid=348208756&ads.sfid=17135549&ads.csid=xumo_web_NBCNWAS_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3830&ads.xumo_contentName=NBCNWAS&ads.xumo_providerId=3830&ads.xumo_providerName=NBCNWAS&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=96c212da-2f02-443e-8430-3648e036b590&ads._fw_vcid2=512116:96c212da-2f02-443e-8430-3648e036b590&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951166/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951166&ads.xumo_streamId=99951166&ads.channelId=99951166&ads.asnw=169843&ads.afid=314830727&ads.sfid=17135549&ads.csid=xumo_web_NBCNPHI_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3819&ads.xumo_contentName=NBCNPHI&ads.xumo_providerId=3819&ads.xumo_providerName=NBCNPHI&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=cd5def06-79c6-4ce5-924d-3f417ac1fa50&ads._fw_vcid2=512116:cd5def06-79c6-4ce5-924d-3f417ac1fa50&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951163/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951163&ads.xumo_streamId=99951163&ads.channelId=99951163&ads.asnw=169843&ads.afid=314830728&ads.sfid=17135549&ads.csid=xumo_web_NBCNNY_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3816&ads.xumo_contentName=NBCNNY&ads.xumo_providerId=3816&ads.xumo_providerName=NBCNNY&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=c3731c0a-7d8f-4f29-a2f4-2a48706ec661&ads._fw_vcid2=512116:c3731c0a-7d8f-4f29-a2f4-2a48706ec661&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951167/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951167&ads.xumo_streamId=99951167&ads.channelId=99951167&ads.asnw=169843&ads.afid=314827096&ads.sfid=17135549&ads.csid=xumo_web_NBCNFL_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3823&ads.xumo_contentName=NBCNFL&ads.xumo_providerId=3823&ads.xumo_providerName=NBCNFL&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=2687fad1-750b-40d0-97b7-8d1cfe13155b&ads._fw_vcid2=512116:2687fad1-750b-40d0-97b7-8d1cfe13155b&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951162/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951162&ads.xumo_streamId=99951162&ads.channelId=99951162&ads.asnw=169843&ads.afid=348208856&ads.sfid=17135549&ads.csid=xumo_web_NBCNBA_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3822&ads.xumo_contentName=NBCNBA&ads.xumo_providerId=3822&ads.xumo_providerName=NBCNBA&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=25698ddc-fd8e-4a11-9d49-4d76e6df4617&ads._fw_vcid2=512116:25698ddc-fd8e-4a11-9d49-4d76e6df4617&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951182/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951182&ads.xumo_streamId=99951182&ads.channelId=99951182&ads.asnw=169843&ads.afid=348207725&ads.sfid=17135549&ads.csid=xumo_web_NBCNDAL_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3831&ads.xumo_contentName=NBCNDAL&ads.xumo_providerId=3831&ads.xumo_providerName=NBCNDAL&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=96edc392-b2a0-4fe4-af28-393192cfb6f5&ads._fw_vcid2=512116:96edc392-b2a0-4fe4-af28-393192cfb6f5&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951164/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951164&ads.xumo_streamId=99951164&ads.channelId=99951164&ads.asnw=169843&ads.afid=314801499&ads.sfid=17135549&ads.csid=xumo_web_NBCNLA_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3817&ads.xumo_contentName=NBCNLA&ads.xumo_providerId=3817&ads.xumo_providerName=NBCNLA&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=7cc658ae-9d10-40dd-9634-82d6353ec8d1&ads._fw_vcid2=512116:7cc658ae-9d10-40dd-9634-82d6353ec8d1&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951185/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951185&ads.xumo_streamId=99951185&ads.channelId=99951185&ads.asnw=169843&ads.afid=348209253&ads.sfid=17135549&ads.csid=xumo_web_NBCNSD_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3821&ads.xumo_contentName=NBCNSD&ads.xumo_providerId=3821&ads.xumo_providerName=NBCNSD&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=533d6289-be12-49c6-867d-5232c10f7da8&ads._fw_vcid2=512116:533d6289-be12-49c6-867d-5232c10f7da8&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
+    },
+    {
+      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951183/hls/master.m3u8?ads.xumo_channelId=99951183&ads.asnw=169843&ads.afid=348209236&ads.sfid=17135549&ads.csid=xumo_web_NBCNCT_ssai_cro&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads._fw_did=9b17d19b-9c00-485b-ab70-ee22fb33de4b&ads._fw_vcid2=512116:9b17d19b-9c00-485b-ab70-ee22fb33de4b&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads.appName=XumoPlay&ads.xumo_contentId=3832&ads.xumo_contentName=NBCNCT&ads.xumo_providerId=3832&ads.xumo_providerName=NBCNCT&ads.channelId=99951183&ads._fw_ifa_type=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:D4WHMVWM0RDV"
     }
   ]
 }
