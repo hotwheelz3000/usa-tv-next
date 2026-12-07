@@ -9,15 +9,7 @@
       "description": "HV:92"
     },
     {
-      "url": "http://181.224.255.210:8001/play/a0qk/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:181"
-    },
-    {
-      "url": "https://jmp2.uk/stvp-DEAJ700004BT",
+      "url": "https://jmp2.uk/stvp-ATAJ700004UZ",
       "behaviorHints": {
         "notWebReady": true
       },
@@ -33,12 +25,20 @@
       "description": "HV:JMP2"
     },
     {
-      "url": "https://jmp2.uk/stvp-ATAJ700004UZ",
+      "url": "https://jmp2.uk/stvp-DEAJ700004BT",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "SD",
       "description": "HV:JMP2"
+    },
+    {
+      "url": "http://181.224.255.210:8001/play/a0qk/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:181"
     }
   ]
 }
