@@ -1,12 +1,12 @@
 {
   "streams": [
     {
-      "url": "http://45.228.234.62:8000/play/a057/index.m3u8",
+      "url": "http://200.115.120.1:8000/play/ca058/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "SD",
-      "description": "HV:45"
+      "description": "HV:200"
     },
     {
       "url": "http://181.119.215.61:8000/play/a0hh/index.m3u8",
@@ -15,6 +15,14 @@
       },
       "name": "SD",
       "description": "HV:181"
+    },
+    {
+      "url": "http://45.228.234.62:8000/play/a057/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:45"
     },
     {
       "url": "http://38.134.250.110:8000/play/a00n/index.m3u8",
@@ -41,12 +49,12 @@
       "description": "HV:181"
     },
     {
-      "url": "http://38.190.100.202:8000/play/a02k/index.m3u8",
+      "url": "http://158.172.217.18:8000/play/a010/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "SD",
-      "description": "HV:38"
+      "description": "HV:158"
     },
     {
       "url": "http://91.235.165.117:8001/play/a08f/index.m3u8",
@@ -57,12 +65,12 @@
       "description": "HV:91"
     },
     {
-      "url": "http://158.172.217.18:8000/play/a010/index.m3u8",
+      "url": "http://38.190.100.202:8000/play/a02k/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "SD",
-      "description": "HV:158"
+      "description": "HV:38"
     },
     {
       "url": "https://tvsen6.aynaott.com/tlc_hd/index.m3u8?e=1784102621&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=032b2c039214b5eb81d1d06aac66a512",
@@ -79,14 +87,6 @@
       },
       "name": "SD",
       "description": "HV:45"
-    },
-    {
-      "url": "http://200.115.120.1:8000/play/ca058/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:200"
     },
     {
       "url": "http://stream.mcquack.net/168/index.m3u8",
