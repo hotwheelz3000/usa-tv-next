@@ -1,7 +1,15 @@
 {
   "streams": [
     {
-      "url": "http://45.228.234.62:8000/play/a04e/index.m3u8",
+      "url": "http://200.115.120.1:8000/play/ca022/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:200"
+    },
+    {
+      "url": "http://45.171.64.30:6060/play/a014/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
@@ -17,7 +25,7 @@
       "description": "HV:181"
     },
     {
-      "url": "http://45.171.64.30:6060/play/a014/index.m3u8",
+      "url": "http://45.228.234.62:8000/play/a04e/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
@@ -25,19 +33,19 @@
       "description": "HV:45"
     },
     {
-      "url": "http://181.78.14.26:4000/play/a04d/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "FHD",
-      "description": "HV:181"
-    },
-    {
       "url": "http://181.224.255.210:8001/play/a0qw/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "SD",
+      "description": "HV:181"
+    },
+    {
+      "url": "http://181.78.14.26:4000/play/a04d/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
       "description": "HV:181"
     },
     {
@@ -57,6 +65,14 @@
       "description": "HV:158"
     },
     {
+      "url": "https://streaming.onnethn.com/TCM_HD/playlist.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:STREAMING"
+    },
+    {
       "url": "https://live.tcm10.com.br/tcm10hd/stream.m3u8",
       "behaviorHints": {
         "notWebReady": true
@@ -71,22 +87,6 @@
       },
       "name": "SD",
       "description": "HV:45"
-    },
-    {
-      "url": "https://streaming.onnethn.com/TCM_HD/playlist.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "FHD",
-      "description": "HV:STREAMING"
-    },
-    {
-      "url": "http://200.115.120.1:8000/play/ca022/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:200"
     },
     {
       "url": "http://45.228.234.9:8000/play/a0jw/index.m3u8",
