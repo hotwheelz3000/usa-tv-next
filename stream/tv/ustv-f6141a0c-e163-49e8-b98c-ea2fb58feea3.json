@@ -17,15 +17,7 @@
       "description": "HV:D3VMPKKD3O2G"
     },
     {
-      "url": "https://jmp2.uk/plu-61c187ef1efe1b0007571711.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:JMP2"
-    },
-    {
-      "url": "https://jmp2.uk/plu-60f85644a9493e0007a1f035.m3u8",
+      "url": "https://jmp2.uk/plu-58af4c093a41ca9d4ecabe96.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
@@ -41,27 +33,11 @@
       "description": "HV:DOUMBTMVNSP0"
     },
     {
-      "url": "https://jmp2.uk/plu-666b38a5efa2a10008b15b3a.m3u8",
+      "url": "https://jmp2.uk/plu-68c32d88f56983aba40052bd.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "SD",
-      "description": "HV:JMP2"
-    },
-    {
-      "url": "https://jmp2.uk/plu-58af4c093a41ca9d4ecabe96.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:JMP2"
-    },
-    {
-      "url": "https://jmp2.uk/stvp-US2500008CV",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "FHD",
       "description": "HV:JMP2"
     },
     {
@@ -73,7 +49,15 @@
       "description": "HV:JMP2"
     },
     {
-      "url": "https://jmp2.uk/plu-61326275b3c86a00078e4833.m3u8",
+      "url": "https://jmp2.uk/plu-5ff768b6a4c8b80008498610.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:JMP2"
+    },
+    {
+      "url": "https://jmp2.uk/plu-60f85644a9493e0007a1f035.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
@@ -89,7 +73,31 @@
       "description": "HV:JMP2"
     },
     {
+      "url": "https://jmp2.uk/plu-61c187ef1efe1b0007571711.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:JMP2"
+    },
+    {
+      "url": "https://jmp2.uk/plu-666b38a5efa2a10008b15b3a.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:JMP2"
+    },
+    {
       "url": "https://jmp2.uk/plu-663946c1b18d700008d9c168.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:JMP2"
+    },
+    {
+      "url": "https://jmp2.uk/stvp-USBC450000130",
       "behaviorHints": {
         "notWebReady": true
       },
@@ -105,15 +113,7 @@
       "description": "HV:JMP2"
     },
     {
-      "url": "https://jmp2.uk/plu-666b265722acab000885c6aa.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:JMP2"
-    },
-    {
-      "url": "https://jmp2.uk/plu-68f690e7a25ba0aab32bed92.m3u8",
+      "url": "https://jmp2.uk/plu-61326275b3c86a00078e4833.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
@@ -129,7 +129,15 @@
       "description": "HV:JMP2"
     },
     {
-      "url": "https://jmp2.uk/plu-68c32d88f56983aba40052bd.m3u8",
+      "url": "https://jmp2.uk/plu-68f690e7a25ba0aab32bed92.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:JMP2"
+    },
+    {
+      "url": "https://jmp2.uk/plu-666b265722acab000885c6aa.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
@@ -145,19 +153,11 @@
       "description": "HV:JMP2"
     },
     {
-      "url": "https://jmp2.uk/plu-5ff768b6a4c8b80008498610.m3u8",
+      "url": "https://jmp2.uk/stvp-US2500008CV",
       "behaviorHints": {
         "notWebReady": true
       },
-      "name": "SD",
-      "description": "HV:JMP2"
-    },
-    {
-      "url": "https://jmp2.uk/stvp-USBC450000130",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
+      "name": "FHD",
       "description": "HV:JMP2"
     }
   ]
