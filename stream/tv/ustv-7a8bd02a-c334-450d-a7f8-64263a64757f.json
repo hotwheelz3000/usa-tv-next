@@ -9,6 +9,14 @@
       "description": "HV:45"
     },
     {
+      "url": "http://200.115.120.1:8000/play/ca010/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:200"
+    },
+    {
       "url": "http://181.224.255.210:8001/play/a0mm/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
@@ -23,14 +31,6 @@
       },
       "name": "SD",
       "description": "HV:38"
-    },
-    {
-      "url": "http://158.172.217.18:8000/play/a00e/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:158"
     },
     {
       "url": "https://tvsen5.aynaott.com/nickjr/index.m3u8?e=1784102581&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=1a9cf0bc5e79f08de29d345545216d31",
@@ -57,12 +57,12 @@
       "description": "HV:45"
     },
     {
-      "url": "http://200.115.120.1:8000/play/ca010/index.m3u8",
+      "url": "http://158.172.217.18:8000/play/a00e/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "SD",
-      "description": "HV:200"
+      "description": "HV:158"
     },
     {
       "url": "http://45.228.234.9:8000/play/a0fz/index.m3u8",
