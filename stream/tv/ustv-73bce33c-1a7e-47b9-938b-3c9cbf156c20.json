@@ -1,6 +1,14 @@
 {
   "streams": [
     {
+      "url": "http://200.115.120.1:8000/play/ca002/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:200"
+    },
+    {
       "url": "http://45.228.234.62:8000/play/a023/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
@@ -9,12 +17,28 @@
       "description": "HV:45"
     },
     {
-      "url": "http://200.115.120.1:8000/play/ca002/index.m3u8",
+      "url": "http://181.78.106.127:5000/play/a0om/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:181 \u00b7 Unverified"
+    },
+    {
+      "url": "http://181.78.106.127:5000/play/a0ow/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "SD",
-      "description": "HV:200"
+      "description": "HV:181 \u00b7 Unverified"
+    },
+    {
+      "url": "http://190.61.42.218:9000/play/a08b/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:190 \u00b7 Unverified"
     },
     {
       "url": "http://176.65.153.40:6002/play/a013/index.m3u8",
@@ -25,14 +49,6 @@
       "description": "HV:176"
     },
     {
-      "url": "http://181.224.255.210:8001/play/a0py/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:181"
-    },
-    {
       "url": "http://38.190.100.202:8000/play/a085/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
@@ -41,12 +57,12 @@
       "description": "HV:38"
     },
     {
-      "url": "http://38.190.100.202:8000/play/a06i/index.m3u8",
+      "url": "http://181.224.255.210:8001/play/a0py/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
-      "name": "FHD",
-      "description": "HV:38"
+      "name": "SD",
+      "description": "HV:181"
     },
     {
       "url": "http://158.172.217.18:8000/play/a03a/index.m3u8",
@@ -55,6 +71,14 @@
       },
       "name": "SD",
       "description": "HV:158"
+    },
+    {
+      "url": "http://92.83.151.161:8808/play/a05m/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:92 \u00b7 Unverified"
     },
     {
       "url": "http://91.235.165.117:8002/play/a08v/index.m3u8",
@@ -73,12 +97,12 @@
       "description": "HV:45"
     },
     {
-      "url": "http://92.114.85.87:8007/play/a009",
+      "url": "https://tvsen5.aynaott.com/cartoonnetwork/index.m3u8?e=1784102579&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=9563d33da06516fd262e9156a110a8d8",
       "behaviorHints": {
         "notWebReady": true
       },
-      "name": "FHD",
-      "description": "HV:92"
+      "name": "SD",
+      "description": "HV:TVSEN5"
     },
     {
       "url": "http://45.167.1.138:8000/play/a00g",
@@ -89,12 +113,20 @@
       "description": "HV:45"
     },
     {
-      "url": "https://tvsen5.aynaott.com/cartoonnetwork/index.m3u8?e=1784102579&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=9563d33da06516fd262e9156a110a8d8",
+      "url": "http://maxotts.maxdigitaltv.com/x-media/C119/master.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "HD",
+      "description": "HV:MAXOTTS \u00b7 Unverified"
+    },
+    {
+      "url": "https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=SBAsUrxODR6nk6ktHKTpoQ&e=2090795468",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "SD",
-      "description": "HV:TVSEN5"
+      "description": "HV:BL \u00b7 Unverified"
     },
     {
       "url": "http://213.91.179.28:8000/play/a08g",
@@ -119,6 +151,22 @@
       },
       "name": "SD",
       "description": "HV:45"
+    },
+    {
+      "url": "http://38.190.100.202:8000/play/a06i/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:38"
+    },
+    {
+      "url": "http://92.114.85.87:8007/play/a009",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:92"
     },
     {
       "url": "http://193.33.39.108:9007/play/a00l",
@@ -167,54 +215,6 @@
       },
       "name": "FHD",
       "description": "HV:S7"
-    },
-    {
-      "url": "http://92.83.151.161:8808/play/a05m/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:92 \u00b7 Unverified"
-    },
-    {
-      "url": "http://190.61.42.218:9000/play/a08b/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:190 \u00b7 Unverified"
-    },
-    {
-      "url": "http://181.78.106.127:5000/play/a0om/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "FHD",
-      "description": "HV:181 \u00b7 Unverified"
-    },
-    {
-      "url": "http://181.78.106.127:5000/play/a0ow/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:181 \u00b7 Unverified"
-    },
-    {
-      "url": "https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=SBAsUrxODR6nk6ktHKTpoQ&e=2090795468",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:BL \u00b7 Unverified"
-    },
-    {
-      "url": "http://maxotts.maxdigitaltv.com/x-media/C119/master.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "HD",
-      "description": "HV:MAXOTTS \u00b7 Unverified"
     }
   ]
 }
