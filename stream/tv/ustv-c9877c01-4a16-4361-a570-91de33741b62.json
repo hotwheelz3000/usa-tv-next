@@ -519,6 +519,30 @@
       },
       "name": "FHD",
       "description": "HV:45"
+    },
+    {
+      "url": "http://186.33.57.100:8000/play/a1kq/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:186 \u00b7 Unverified"
+    },
+    {
+      "url": "http://181.78.106.127:5000/play/a0qf/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:181 \u00b7 Unverified"
+    },
+    {
+      "url": "http://181.78.106.127:5000/play/ca033/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:181 \u00b7 Unverified"
     }
   ]
 }
