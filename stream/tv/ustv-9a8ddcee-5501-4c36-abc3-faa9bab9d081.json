@@ -119,6 +119,38 @@
       },
       "name": "SD",
       "description": "HV:BDD9B4EF"
+    },
+    {
+      "url": "https://s11host3.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config14/playlist.m3u8?ads.cdnhost=s11host3.localnow.api.cms.amdvids.com&ads.playbackid=066D3CDB-3E22-41A6-B041-C7F85793BE7E&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=066D3CDB-3E22-41A6-B041-C7F85793BE7E&ads.n4=content_name&ads.v4=ION%20Mystery&ads.n21=h&ads.v21=1080&ads.n22=cust_devicename&ads.v22=desktop_web&ads.n23=w&ads.v23=1920&ads.n24=channel_language&ads.v24=en&ads.n25=app_store_url&ads.v25=&ads.n26=channel_genre&ads.v26=Drama&ads.n27=channel_name&ads.v27=ION%20Mystery&ads.n28=channel_rating&ads.v28=TV-PG&ads.n29=channel_title&ads.v29=ION%20Mystery&ads.n30=network_name&ads.v30=ion-mystery&ads.n31=channel_ext_id&ads.v31=&ads.n32=channel_company_id&ads.v32=AMDP500574&ads.n33=channel_corp&ads.v33=ION%20Media%20Networks&ads.n34=content_provider&ads.v34=ion-mystery&ads.n35=gpp&ads.v35=&ads.n36=channel_id&ads.v36=066D3CDB-3E22-41A6-B041-C7F85793BE7E&ads.n37=content_custom_1_param&ads.v37=066D3CDB-3E22-41A6-B041-C7F85793BE7E&ads.n38=device_model&ads.v38=&ads.n39=ua&ads.v39=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n40=gpp_sid&ads.v40=&ads.n41=app_name&ads.v41=&ads.n42=device_type&ads.v42=&ads.n43=content_custom_3_param&ads.v43=channel&ads.n44=app_version&ads.v44=0.0.0&ads.n45=content_livestream&ads.v45=1&ads.n46=dnt&ads.v46=&ads.n47=content_custom_2_param&ads.v47=AMDB013703&ads.n48=ifa_type&ads.v48=&ads.n49=device_make&ads.v49=&ads.n50=us_privacy&ads.v50=1NYY&ads.n51=did&ads.v51=&ads.n52=content_type&ads.v52=channel&ads.n53=app_bundle&ads.v53=&ads.n54=content_producer_name&ads.v54=ION%20Media%20Networks&ads.n55=url&ads.v55=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n56=ip&ads.v56=187.14.239.54&ads.n57=pos&ads.v57=midroll&ads.n58=channel_brand_id&ads.v58=AMDB013703",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:S11HOST3"
+    },
+    {
+      "url": "https://jmp2.uk/stvp-USBC24000223S",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "Audio",
+      "description": "HV:JMP2 \u00b7 Unverified"
+    },
+    {
+      "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99951157/hls/playlist.m3u8?ads.xumo_channelId=99951157&ads._fw_ifa_type=&ads._fw_did=96e7725d-f7ca-4e24-907b-a6954bdecaf8&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=ScrippsIONMystery&ads.csid=xumo_web_ScrippsIONMystery_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=Drama,Crime,GD,Entertainment,GV,SM&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=Drama,Crime,GD,Entertainment,GV,SM&ads._fw_content_rating=&ads.xumo_contentId=3803&ads.xumo_contentName=ScrippsIONMystery&ads.xumo_providerId=3803&ads.xumo_providerName=ScrippsIONMystery&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99951157&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:DBRB49PJOYMG \u00b7 Unverified"
+    },
+    {
+      "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99951157/hls/playlist.m3u8?ads.xumo_channelId=99951157&ads._fw_ifa_type=&ads._fw_did=1059b8ba-f1b5-4a18-b643-04709b7724ca&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=ScrippsIONMystery&ads.csid=xumo_web_ScrippsIONMystery_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=Drama,Crime,GD,Entertainment,GV,SM&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=Drama,Crime,GD,Entertainment,GV,SM&ads._fw_content_rating=&ads.xumo_contentId=3803&ads.xumo_contentName=ScrippsIONMystery&ads.xumo_providerId=3803&ads.xumo_providerName=ScrippsIONMystery&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99951157&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:DBRB49PJOYMG \u00b7 Unverified"
     }
   ]
 }
