@@ -119,6 +119,38 @@
       },
       "name": "SD",
       "description": "HV:45"
+    },
+    {
+      "url": "http://maxotts.maxdigitaltv.com/x-media/C88/master.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:MAXOTTS \u00b7 Unverified"
+    },
+    {
+      "url": "https://bl.rutube.ru/livestream/7c3d1a4cc0b4dff1176aa2dbb0b90000/index.m3u8?s=ucSu7Uff-i2jssTWTRbRCQ&e=2095765954&scheme=https",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:BL \u00b7 Unverified"
+    },
+    {
+      "url": "http://190.61.42.218:9000/play/a01g/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:190 \u00b7 Unverified"
+    },
+    {
+      "url": "http://181.78.106.127:5000/play/a0qe/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:181 \u00b7 Unverified"
     }
   ]
 }
