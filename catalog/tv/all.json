@@ -1158,6 +1158,31 @@
       ]
     },
     {
+      "id": "ustv-61b04b2e-1042-4337-a026-40bd15551afc",
+      "tvgId": "ComedyCentral.us@East",
+      "name": "Comedy Central",
+      "country": "USA",
+      "countryCode": "us",
+      "genre": "Entertainment",
+      "logo": "https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/comedy-central-us.png",
+      "time": null,
+      "type": "tv",
+      "poster": "https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/posters/usa/comedy-central-us.png",
+      "genres": [
+        "Entertainment"
+      ],
+      "streams": [
+        {
+          "url": "http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "FHD",
+          "description": "HV:23"
+        }
+      ]
+    },
+    {
       "id": "ustv-0887f9e1-fb04-42a6-a0d3-e634f64284ac",
       "tvgId": null,
       "name": "Comedy TV",
@@ -1741,6 +1766,22 @@
           "description": "HV:LIVE-MANIFES"
         }
       ]
+    },
+    {
+      "id": "ustv-fd690365-5819-4319-9fa8-df82fe22933a",
+      "tvgId": "",
+      "name": "Freeform",
+      "country": "USA",
+      "countryCode": "us",
+      "genre": "Entertainment",
+      "logo": "https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/freeform-us.png",
+      "time": null,
+      "type": "tv",
+      "poster": "https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/posters/usa/freeform-us.png",
+      "genres": [
+        "Entertainment"
+      ],
+      "streams": []
     },
     {
       "id": "ustv-3a01ed05-44c1-4c7a-aaff-4775c515d702",
@@ -2493,6 +2534,31 @@
           },
           "name": "HD",
           "description": "HV:IPTVBD"
+        }
+      ]
+    },
+    {
+      "id": "ustv-d3b8fac9-8b97-485f-8592-853deacfe460",
+      "tvgId": null,
+      "name": "MeTV Toons",
+      "country": "USA",
+      "countryCode": "us",
+      "genre": "Kids",
+      "logo": "https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/me-tv-toons-us.png",
+      "time": null,
+      "type": "tv",
+      "poster": "https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/posters/usa/me-tv-toons-us.png",
+      "genres": [
+        "Kids"
+      ],
+      "streams": [
+        {
+          "url": "https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8",
+          "behaviorHints": {
+            "notWebReady": true
+          },
+          "name": "HD",
+          "description": "Web \u00b7 HV:SR-LIVE-WEIG"
         }
       ]
     },
@@ -3802,72 +3868,6 @@
         "Sports"
       ],
       "streams": []
-    },
-    {
-      "id": "ustv-61b04b2e-1042-4337-a026-40bd15551afc",
-      "tvgId": "ComedyCentral.us@East",
-      "name": "Comedy Central",
-      "country": "USA",
-      "countryCode": "us",
-      "genre": "Entertainment",
-      "logo": "https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/comedy-central-us.png",
-      "time": null,
-      "type": "tv",
-      "poster": "https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/posters/usa/comedy-central-us.png",
-      "genres": [
-        "Entertainment"
-      ],
-      "streams": [
-        {
-          "url": "http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "FHD",
-          "description": "HV:23"
-        }
-      ]
-    },
-    {
-      "id": "ustv-fd690365-5819-4319-9fa8-df82fe22933a",
-      "tvgId": "",
-      "name": "Freeform",
-      "country": "USA",
-      "countryCode": "us",
-      "genre": "Entertainment",
-      "logo": "https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/freeform-us.png",
-      "time": null,
-      "type": "tv",
-      "poster": "https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/posters/usa/freeform-us.png",
-      "genres": [
-        "Entertainment"
-      ],
-      "streams": []
-    },
-    {
-      "id": "ustv-d3b8fac9-8b97-485f-8592-853deacfe460",
-      "tvgId": null,
-      "name": "MeTV Toons",
-      "country": "USA",
-      "countryCode": "us",
-      "genre": "Kids",
-      "logo": "https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/me-tv-toons-us.png",
-      "time": null,
-      "type": "tv",
-      "poster": "https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/posters/usa/me-tv-toons-us.png",
-      "genres": [
-        "Kids"
-      ],
-      "streams": [
-        {
-          "url": "https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8",
-          "behaviorHints": {
-            "notWebReady": true
-          },
-          "name": "HD",
-          "description": "Web \u00b7 HV:SR-LIVE-WEIG"
-        }
-      ]
     }
   ]
 }
