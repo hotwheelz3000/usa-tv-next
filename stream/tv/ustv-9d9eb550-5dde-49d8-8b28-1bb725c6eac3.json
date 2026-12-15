@@ -1,20 +1,20 @@
 {
   "streams": [
     {
-      "url": "https://iptvbd.live/metv1080/1080.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "HD",
-      "description": "HV:IPTVBD"
-    },
-    {
       "url": "http://173.225.32.123/KPRY-MeTV-2347/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "SD",
       "description": "HV:173"
+    },
+    {
+      "url": "https://iptvbd.live/metv1080/1080.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "HD",
+      "description": "HV:IPTVBD"
     }
   ]
 }
