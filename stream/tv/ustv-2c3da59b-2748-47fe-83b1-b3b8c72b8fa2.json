@@ -135,6 +135,14 @@
       },
       "name": "FHD",
       "description": "HV:138"
+    },
+    {
+      "url": "http://186.33.57.100:8000/play/a21u/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:186 \u00b7 Unverified"
     }
   ]
 }
