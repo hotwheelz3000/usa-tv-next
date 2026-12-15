@@ -47,6 +47,14 @@
       },
       "name": "Pursuit (FHD)",
       "description": "HV:LINEAR-205"
+    },
+    {
+      "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991648/hls/playlist.m3u8?ads.xumo_channelId=99991648",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:DBRB49PJOYMG \u00b7 Unverified"
     }
   ]
 }
