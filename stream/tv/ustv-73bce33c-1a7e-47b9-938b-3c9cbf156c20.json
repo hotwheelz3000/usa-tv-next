@@ -167,6 +167,54 @@
       },
       "name": "FHD",
       "description": "HV:S7"
+    },
+    {
+      "url": "http://92.83.151.161:8808/play/a05m/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:92 \u00b7 Unverified"
+    },
+    {
+      "url": "http://190.61.42.218:9000/play/a08b/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:190 \u00b7 Unverified"
+    },
+    {
+      "url": "http://181.78.106.127:5000/play/a0om/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:181 \u00b7 Unverified"
+    },
+    {
+      "url": "http://181.78.106.127:5000/play/a0ow/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:181 \u00b7 Unverified"
+    },
+    {
+      "url": "https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=SBAsUrxODR6nk6ktHKTpoQ&e=2090795468",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:BL \u00b7 Unverified"
+    },
+    {
+      "url": "http://maxotts.maxdigitaltv.com/x-media/C119/master.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "HD",
+      "description": "HV:MAXOTTS \u00b7 Unverified"
     }
   ]
 }
