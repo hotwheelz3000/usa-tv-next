@@ -327,6 +327,62 @@
       },
       "name": "SD",
       "description": "HV:45"
+    },
+    {
+      "url": "http://92.83.151.161:8808/play/a04y/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:92 \u00b7 Unverified"
+    },
+    {
+      "url": "http://190.61.42.218:9000/play/a05b/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:190 \u00b7 Unverified"
+    },
+    {
+      "url": "http://186.33.57.100:8000/play/a2k9/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:186 \u00b7 Unverified"
+    },
+    {
+      "url": "http://181.78.106.127:5000/play/a0qd/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:181 \u00b7 Unverified"
+    },
+    {
+      "url": "http://181.78.106.127:5000/play/ca061/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:181 \u00b7 Unverified"
+    },
+    {
+      "url": "http://maxotts.maxdigitaltv.com/x-media/C202/master.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:MAXOTTS \u00b7 Unverified"
+    },
+    {
+      "url": "https://lds-timeline-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lds-timeline-rakuten/CDN/master.m3u8?ads_amagi_channel_id=731&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=history&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.89.194.151&ads_market=uk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=history-hit_uk&ads_rtv_content_id=2916&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=05ca664c-0e1e-4c3b-8a86-7ac07c247518&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:LDS-TIMELINE \u00b7 Unverified"
     }
   ]
 }
