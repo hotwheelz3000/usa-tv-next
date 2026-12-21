@@ -1,20 +1,20 @@
 {
   "streams": [
     {
-      "url": "http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "Boomerang (FHD)",
-      "description": "MJE"
-    },
-    {
       "url": "http://181.119.215.61:8000/play/a0g0/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "SD",
       "description": "HV:181"
+    },
+    {
+      "url": "https://toy.vcdn.fyi/boomreborn/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:TOY"
     },
     {
       "url": "https://live-us1.thaimomo.com/live-as/chboomerang-2/chunklist_w135479847.m3u8",
@@ -25,12 +25,12 @@
       "description": "HV:LIVE-US1"
     },
     {
-      "url": "https://toy.vcdn.fyi/boomreborn/index.m3u8",
+      "url": "http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
-      "name": "SD",
-      "description": "HV:TOY"
+      "name": "Boomerang (FHD)",
+      "description": "MJE"
     },
     {
       "url": "http://45.228.234.9:8000/play/a0g0/index.m3u8",
