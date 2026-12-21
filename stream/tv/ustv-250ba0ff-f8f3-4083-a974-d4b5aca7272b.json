@@ -1,6 +1,14 @@
 {
   "streams": [
     {
+      "url": "http://45.228.234.62:8000/play/a059/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:45"
+    },
+    {
       "url": "http://45.228.234.62:8000/play/a003/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
@@ -25,12 +33,12 @@
       "description": "HV:38"
     },
     {
-      "url": "http://205.235.6.29:8000/play/a11i/index.m3u8",
+      "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "HD",
-      "description": "HV:205"
+      "description": "HV:85"
     },
     {
       "url": "http://38.190.100.202:8000/play/a00u/index.m3u8",
@@ -41,19 +49,19 @@
       "description": "HV:38"
     },
     {
-      "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8",
+      "url": "http://181.224.200.5:2277/play/a02c/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "HD",
-      "description": "HV:85"
+      "description": "HV:181"
     },
     {
-      "url": "http://158.172.217.18:8000/play/a02u/index.m3u8",
+      "url": "http://158.172.217.18:8000/play/a0ny/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
-      "name": "SD",
+      "name": "HD",
       "description": "HV:158"
     },
     {
@@ -65,36 +73,12 @@
       "description": "HV:158"
     },
     {
-      "url": "http://158.172.217.18:8000/play/a0ny/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "HD",
-      "description": "HV:158"
-    },
-    {
-      "url": "http://181.224.200.5:2277/play/a02c/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "HD",
-      "description": "HV:181"
-    },
-    {
-      "url": "https://cdn-5.nxplay.com.br/ESPN_2/tracks-v2a1/mono.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "Audio",
-      "description": "HV:CDN-5"
-    },
-    {
-      "url": "http://45.228.234.62:8000/play/a059/index.m3u8",
+      "url": "http://158.172.217.18:8000/play/a02u/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "SD",
-      "description": "HV:45"
+      "description": "HV:158"
     },
     {
       "url": "http://45.167.1.138:8000/play/a06b",
@@ -111,6 +95,22 @@
       },
       "name": "SD",
       "description": "HV:45"
+    },
+    {
+      "url": "https://cdn-5.nxplay.com.br/ESPN_2/tracks-v2a1/mono.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "Audio",
+      "description": "HV:CDN-5"
+    },
+    {
+      "url": "http://205.235.6.29:8000/play/a11i/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "HD",
+      "description": "HV:205"
     },
     {
       "url": "http://190.61.47.54:8000/play/a005/index.m3u8",
