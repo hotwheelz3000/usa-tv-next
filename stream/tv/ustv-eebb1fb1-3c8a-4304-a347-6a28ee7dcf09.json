@@ -41,12 +41,12 @@
       "description": "HV:190 \u00b7 Unverified"
     },
     {
-      "url": "http://38.190.100.202:8000/play/a02k/index.m3u8",
+      "url": "http://88.212.15.50/live/test_tlc_1200_atk/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
-      "name": "SD",
-      "description": "HV:38"
+      "name": "FHD",
+      "description": "HV:88"
     },
     {
       "url": "http://181.224.255.210:8001/play/a0mn/index.m3u8",
@@ -57,12 +57,12 @@
       "description": "HV:181"
     },
     {
-      "url": "http://88.212.15.50/live/test_tlc_1200_atk/playlist.m3u8",
+      "url": "http://38.190.100.202:8000/play/a02k/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
-      "name": "FHD",
-      "description": "HV:88"
+      "name": "SD",
+      "description": "HV:38"
     },
     {
       "url": "http://158.172.217.18:8000/play/a010/index.m3u8",
@@ -89,6 +89,22 @@
       "description": "HV:38"
     },
     {
+      "url": "https://bl.rutube.ru/livestream/7c3d1a4cc0b4dff1176aa2dbb0b90000/index.m3u8?s=ucSu7Uff-i2jssTWTRbRCQ&e=2095765954&scheme=https",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:BL \u00b7 Unverified"
+    },
+    {
+      "url": "http://45.167.1.138:8000/play/a03k",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:45"
+    },
+    {
       "url": "https://tvsen6.aynaott.com/tlc_hd/index.m3u8?e=1784102621&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=032b2c039214b5eb81d1d06aac66a512",
       "behaviorHints": {
         "notWebReady": true
@@ -103,22 +119,6 @@
       },
       "name": "SD",
       "description": "HV:MAXOTTS \u00b7 Unverified"
-    },
-    {
-      "url": "http://45.167.1.138:8000/play/a03k",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:45"
-    },
-    {
-      "url": "https://bl.rutube.ru/livestream/7c3d1a4cc0b4dff1176aa2dbb0b90000/index.m3u8?s=ucSu7Uff-i2jssTWTRbRCQ&e=2095765954&scheme=https",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:BL \u00b7 Unverified"
     },
     {
       "url": "http://stream.mcquack.net/168/index.m3u8",
