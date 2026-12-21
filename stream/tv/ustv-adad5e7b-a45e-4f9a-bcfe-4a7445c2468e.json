@@ -1,14 +1,6 @@
 {
   "streams": [
     {
-      "url": "https://jmp2.uk/stvp-DEAJ700004BT",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:JMP2"
-    },
-    {
       "url": "https://jmp2.uk/stvp-CHAJ700004GX",
       "behaviorHints": {
         "notWebReady": true
@@ -18,6 +10,14 @@
     },
     {
       "url": "https://jmp2.uk/stvp-ATAJ700004UZ",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:JMP2"
+    },
+    {
+      "url": "https://jmp2.uk/stvp-DEAJ700004BT",
       "behaviorHints": {
         "notWebReady": true
       },
