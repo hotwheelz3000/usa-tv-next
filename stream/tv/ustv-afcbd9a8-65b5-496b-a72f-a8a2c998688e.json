@@ -1,22 +1,6 @@
 {
   "streams": [
     {
-      "url": "http://200.115.120.1:8000/play/ca022/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:200"
-    },
-    {
-      "url": "http://45.171.64.30:6060/play/a014/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:45"
-    },
-    {
       "url": "http://181.119.215.61:8000/play/a0jw/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
@@ -25,12 +9,12 @@
       "description": "HV:181"
     },
     {
-      "url": "http://181.78.106.127:5000/play/a003/index.m3u8",
+      "url": "http://200.115.120.1:8000/play/ca022/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "SD",
-      "description": "HV:181 \u00b7 Unverified"
+      "description": "HV:200"
     },
     {
       "url": "http://45.228.234.62:8000/play/a04e/index.m3u8",
@@ -41,12 +25,20 @@
       "description": "HV:45"
     },
     {
-      "url": "http://181.78.14.26:4000/play/a04d/index.m3u8",
+      "url": "http://181.78.106.127:5000/play/a003/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
-      "name": "FHD",
-      "description": "HV:181"
+      "name": "SD",
+      "description": "HV:181 \u00b7 Unverified"
+    },
+    {
+      "url": "http://45.171.64.30:6060/play/a014/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:45"
     },
     {
       "url": "http://190.61.42.218:9000/play/a00l/index.m3u8",
@@ -57,6 +49,14 @@
       "description": "HV:190 \u00b7 Unverified"
     },
     {
+      "url": "http://181.224.255.210:8001/play/a0qw/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:181"
+    },
+    {
       "url": "http://38.190.100.202:8000/play/a07c/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
@@ -65,12 +65,12 @@
       "description": "HV:38"
     },
     {
-      "url": "http://181.224.255.210:8001/play/a0qw/index.m3u8",
+      "url": "https://streaming.onnethn.com/TCM_HD/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
-      "name": "SD",
-      "description": "HV:181"
+      "name": "FHD",
+      "description": "HV:STREAMING"
     },
     {
       "url": "http://158.172.217.18:8000/play/a038/index.m3u8",
@@ -97,12 +97,12 @@
       "description": "HV:45"
     },
     {
-      "url": "https://streaming.onnethn.com/TCM_HD/playlist.m3u8",
+      "url": "http://181.78.14.26:4000/play/a04d/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "FHD",
-      "description": "HV:STREAMING"
+      "description": "HV:181"
     },
     {
       "url": "http://45.228.234.9:8000/play/a0jw/index.m3u8",
