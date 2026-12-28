@@ -17,14 +17,6 @@
       "description": "HV:181"
     },
     {
-      "url": "http://45.228.234.62:8000/play/a057/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:45"
-    },
-    {
       "url": "http://181.78.106.127:5000/play/a0qe/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
@@ -33,20 +25,20 @@
       "description": "HV:181 \u00b7 Unverified"
     },
     {
+      "url": "http://45.228.234.62:8000/play/a057/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:45"
+    },
+    {
       "url": "http://190.61.42.218:9000/play/a01g/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "SD",
       "description": "HV:190 \u00b7 Unverified"
-    },
-    {
-      "url": "http://88.212.15.50/live/test_tlc_1200_atk/playlist.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "FHD",
-      "description": "HV:88"
     },
     {
       "url": "http://181.224.255.210:8001/play/a0mn/index.m3u8",
@@ -65,6 +57,14 @@
       "description": "HV:38"
     },
     {
+      "url": "http://88.212.15.50/live/test_tlc_1200_atk/playlist.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:88"
+    },
+    {
       "url": "http://158.172.217.18:8000/play/a010/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
@@ -79,6 +79,22 @@
       },
       "name": "SD",
       "description": "HV:91"
+    },
+    {
+      "url": "http://maxotts.maxdigitaltv.com/x-media/C88/master.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:MAXOTTS \u00b7 Unverified"
+    },
+    {
+      "url": "http://45.167.1.138:8000/play/a03k",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:45"
     },
     {
       "url": "http://38.134.250.110:8000/play/a00n/index.m3u8",
@@ -97,28 +113,12 @@
       "description": "HV:BL \u00b7 Unverified"
     },
     {
-      "url": "http://45.167.1.138:8000/play/a03k",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:45"
-    },
-    {
       "url": "https://tvsen6.aynaott.com/tlc_hd/index.m3u8?e=1784102621&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=032b2c039214b5eb81d1d06aac66a512",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "SD",
       "description": "HV:TVSEN6"
-    },
-    {
-      "url": "http://maxotts.maxdigitaltv.com/x-media/C88/master.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:MAXOTTS \u00b7 Unverified"
     },
     {
       "url": "http://stream.mcquack.net/168/index.m3u8",
