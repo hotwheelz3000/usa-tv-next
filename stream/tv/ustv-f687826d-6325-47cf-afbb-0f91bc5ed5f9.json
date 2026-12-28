@@ -1,20 +1,12 @@
 {
   "streams": [
     {
-      "url": "http://51.222.31.20:8000/play/a00l/index.m3u8",
+      "url": "http://38.65.175.84:8000/play/a093/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "SD",
-      "description": "HV:51"
-    },
-    {
-      "url": "http://23.237.104.106:8080/USA_MOREMAX/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "FHD",
-      "description": "HV:23"
+      "description": "HV:38"
     },
     {
       "url": "http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8",
@@ -25,12 +17,36 @@
       "description": "HV:23"
     },
     {
-      "url": "http://38.65.175.84:8000/play/a093/index.m3u8",
+      "url": "http://23.237.104.106:8080/USA_MOREMAX/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:23"
+    },
+    {
+      "url": "http://23.237.104.106:8080/USA_5STARMAX/tracks-v1a1/mono.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:23"
+    },
+    {
+      "url": "http://23.237.104.106:8080/USA_5STARMAX/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:23"
+    },
+    {
+      "url": "http://51.222.31.20:8000/play/a00l/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "SD",
-      "description": "HV:38"
+      "description": "HV:51"
     },
     {
       "url": "http://200.115.120.1:8000/play/ca122/index.m3u8",
@@ -81,14 +97,6 @@
       "description": "HV:190 \u00b7 Unverified"
     },
     {
-      "url": "http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "FHD",
-      "description": "HV:88"
-    },
-    {
       "url": "http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": true
@@ -105,6 +113,22 @@
       "description": "HV:181"
     },
     {
+      "url": "http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "FHD",
+      "description": "HV:88"
+    },
+    {
+      "url": "https://streaming.onnethn.com/CINEMAX/playlist.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:STREAMING"
+    },
+    {
       "url": "http://158.172.217.18:8000/play/a002/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
@@ -113,12 +137,12 @@
       "description": "HV:158"
     },
     {
-      "url": "http://38.190.100.202:8000/play/a02f/index.m3u8",
+      "url": "http://91.235.165.117:8002/play/a08o/index.m3u8",
       "behaviorHints": {
         "notWebReady": true
       },
-      "name": "SD",
-      "description": "HV:38"
+      "name": "FHD",
+      "description": "HV:91"
     },
     {
       "url": "http://91.235.165.117:8002/play/a08n/index.m3u8",
@@ -126,14 +150,6 @@
         "notWebReady": true
       },
       "name": "SD",
-      "description": "HV:91"
-    },
-    {
-      "url": "http://91.235.165.117:8002/play/a08o/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "FHD",
       "description": "HV:91"
     },
     {
@@ -153,36 +169,20 @@
       "description": "HV:DASH2"
     },
     {
+      "url": "http://38.190.100.202:8000/play/a02f/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "name": "SD",
+      "description": "HV:38"
+    },
+    {
       "url": "http://45.167.1.138:8000/play/a04m",
       "behaviorHints": {
         "notWebReady": true
       },
       "name": "SD",
       "description": "HV:45"
-    },
-    {
-      "url": "https://streaming.onnethn.com/CINEMAX/playlist.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "SD",
-      "description": "HV:STREAMING"
-    },
-    {
-      "url": "http://23.237.104.106:8080/USA_5STARMAX/tracks-v1a1/mono.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "FHD",
-      "description": "HV:23"
-    },
-    {
-      "url": "http://23.237.104.106:8080/USA_5STARMAX/index.m3u8",
-      "behaviorHints": {
-        "notWebReady": true
-      },
-      "name": "FHD",
-      "description": "HV:23"
     },
     {
       "url": "http://92.83.151.161:8808/play/a04c/index.m3u8",
